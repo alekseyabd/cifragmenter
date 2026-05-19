@@ -45,12 +45,18 @@ In this mode, all ligands coordinated by metal atoms will be found. Information 
 
 ## Additional Fragmentation Settings
 ```--ccdc-chemical-name```: label of the CIF file line containing the substance name (default: _chemical_name_systematic)
+
 ```--db-code-pattern```: label of the CIF file line containing the structure Ref-code in the database (default: _database_code_depnum_ccdc_archive)
+
 ```--min-occ```: threshold value for atomic position occupancy. Positions containing elements with occupancy below this threshold are excluded from further analysis, as they likely correspond to partially occupied positions (default: 0.5)
+
 ```--property```: label of the CIF file line containing information about a certain property of the substance (default: melting_point)
+
 ```--timeout```: maximum time in seconds spent on fragmenting one CIF file. Files whose processing time exceeds this value will be skipped and moved to the timeout folder
 ```--n_jobs```: the number of processor cores that will be used to perform parallel tasks
+
 ```--uniq_fragments```: duplicate fragment removal mode. In `"cryst"` mode, all crystallographically distinct fragments are preserved. In `"chem"` mode, for fragments with the same composition and structure, the properties are preserved on the atoms of one of the members of the detected duplicate group. The remaining fragments of the group are removed.
+
 ```--average_values```: Averaging values. In the "mode" mode, you can save all the values ​​of the characteristics of the coordination links in the properties of one of the representatives of the group of duplicates (```"y"```) or average them (```"n"```).
 
 
