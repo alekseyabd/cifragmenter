@@ -57,7 +57,7 @@ In this mode, all ligands coordinated by metal atoms will be found. Information 
 
 ```--uniq_fragments```: duplicate fragment removal mode. In `"cryst"` mode, all crystallographically distinct fragments are preserved. In `"chem"` mode, for fragments with the same composition and structure, the properties are preserved on the atoms of one of the members of the detected duplicate group. The remaining fragments of the group are removed.
 
-```--average_values```: Averaging values. In the "mode" mode, you can save all the values ​​of the characteristics of the coordination links in the properties of one of the representatives of the group of duplicates (```"y"```) or average them (```"n"```).
+```--average_values```: Averaging values. In the `"--uniq_fragments chem"` mode, you can save all the values ​​of the characteristics of the coordination links in the properties of one of the representatives of the group of duplicates (```"y"```) or average them (```"n"```).
 
 
 ## Saving Fragmentation Results
