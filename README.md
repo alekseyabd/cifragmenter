@@ -5,9 +5,9 @@ CIFragmenter is an algorithm for automated fragmentation of CIF files while pres
 ## Environment Activation for macOS/Linux
 1. In the terminal, navigate to the project folder
 2. Create environment from YAML file
-conda env create -f environment.yml
+```conda env create -f environment.yml```
 3. Activation
-conda activate cifragmenter
+```conda activate cifragmenter```
 
 ## Environment Activation for Windows
 1. Via cmd.exe, navigate to the project folder
