@@ -1,0 +1,113 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_YIQGEL
+_audit_creation_date 2008-02-19
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD YIQGEL
+_database_code_depnum_ccdc_archive 'CCDC 671599'
+_chemical_formula_sum 'C1 H2 Br1 Cl1'
+_chemical_formula_moiety
+;
+C1 H2 Br1 Cl1
+;
+_journal_coeditor_code "IUCr AV5094"
+_journal_coden_Cambridge 622
+_journal_volume 63
+_journal_year 2007
+_journal_page_first 903
+_journal_name_full 'Acta Crystallogr.,Sect.B:Struct.Sci. '
+loop_
+_publ_author_name
+"M.Podsiadlo"
+"A.Katrusiak"
+_chemical_name_systematic
+;
+Bromochloromethane
+;
+_chemical_melting_point 185
+_cell_volume    729.307
+_exptl_crystal_colour 'colorless'
+_exptl_crystal_density_diffrn 2.357
+_exptl_special_details
+;
+low-temperature freezing gives rise to the monoclinic polymorph, whereas 
+high-pressure gives the orthorhombic polymorph
+monoclinic polymorph
+Isostructural with CH2Br2
+;
+_exptl_crystal_description 'irregular'
+_exptl_crystal_preparation 'from the melt'
+_diffrn_ambient_temperature 170
+_refine_special_details
+;
+There are two mixed Br/Cl atom sites with occupancies 0.508:0.492 and 
+0.492:0.508.
+;
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.0656
+_refine_ls_wR_factor_gt 0.0656
+_symmetry_cell_setting monoclinic
+_symmetry_space_group_name_H-M 'C 2/c'
+_symmetry_Int_Tables_number 15
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2+x,1/2+y,z
+3 -x,y,1/2-z
+4 1/2-x,1/2+y,1/2-z
+5 -x,-y,-z
+6 -1/2-x,-1/2-y,-z
+7 x,-y,-1/2+z
+8 -1/2+x,-1/2-y,-1/2+z
+_cell_length_a 11.959(2)
+_cell_length_b 4.4531(9)
+_cell_length_c 14.873(3)
+_cell_angle_alpha 90
+_cell_angle_beta 112.96(3)
+_cell_angle_gamma 90
+_cell_formula_units_Z 8
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+H 0.23
+Br 1.21
+Cl 0.99
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Br1 Br 0.09023(3) 0.6643(2) 0.13228(7)
+Cl1 Cl 0.34640(3) 0.6410(2) 0.13258(7)
+C1 C 0.2014(6) 0.43217(10) 0.1066(2)
+H1 H 0.16979(17) 0.3694(12) 0.0388(4)
+H2 H 0.22013(17) 0.2511(2) 0.1460(3)
+Cl2? Cl 0.09023(3) 0.6643(2) 0.13228(7)
+Br2? Br 0.34640(3) 0.6410(2) 0.13258(7)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_distance
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Br1 C1 1.838 1_555 1_555
+Cl1 C1 1.870 1_555 1_555
+C1 H1 0.970 1_555 1_555
+H2 C1 0.970 1_555 1_555
+#END

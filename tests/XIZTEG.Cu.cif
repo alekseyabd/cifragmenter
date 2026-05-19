@@ -1,0 +1,222 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_XIZTEG
+_audit_creation_date 2008-10-31
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD XIZTEG
+_database_code_depnum_ccdc_archive 'CCDC 617188'
+_chemical_formula_sum 'C29 H25 Cu1 N3 P1 S1'
+_chemical_formula_moiety
+;
+C29 H25 Cu1 N3 P1 S1
+;
+_journal_coden_Cambridge 1290
+_journal_year 2008
+_journal_page_first 1974
+_journal_name_full 'Eur.J.Inorg.Chem. '
+loop_
+_publ_author_name
+"C.Pettinari"
+"C.di Nicola"
+"F.Marchetti"
+"R.Pettinari"
+"B.W.Skelton"
+"N.Somers"
+"A.H.White"
+"W.T.Robinson"
+"M.R.Chierotti"
+"R.Gobetto"
+"C.Nervi"
+_chemical_name_systematic
+;
+Isothiocyanato-bis(pyridine)-triphenylphosphine-copper(i)
+;
+_chemical_melting_point 387
+_cell_volume   1308.729
+_exptl_crystal_colour 'colorless'
+_exptl_crystal_density_diffrn 1.376
+_exptl_special_details
+;
+Melting point range 387-393K
+triboluminescent
+
+;
+_exptl_crystal_description 'prism'
+_diffrn_ambient_temperature 153
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.022
+_refine_ls_wR_factor_gt 0.022
+_symmetry_cell_setting monoclinic
+_symmetry_space_group_name_H-M 'P 21'
+_symmetry_Int_Tables_number 4
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,-z
+_cell_length_a 9.4371(8)
+_cell_length_b 15.1857(14)
+_cell_length_c 10.2446(9)
+_cell_angle_alpha 90
+_cell_angle_beta 116.948(2)
+_cell_angle_gamma 90
+_cell_formula_units_Z 2
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+H 0.23
+Cu 1.52
+N 0.68
+P 1.05
+S 1.02
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Cu1 Cu 0.56705(2) 0.00000(1) 0.38427(2)
+S1 S 0.82322(6) 0.27674(3) 0.46888(6)
+C1 C 0.7638(2) 0.17426(12) 0.45450(18)
+N1 N 0.7216(2) 0.10113(12) 0.4433(2)
+P1 P 0.48006(5) -0.04512(3) 0.15709(4)
+C2 C 0.6366(2) -0.05587(9) 0.10016(17)
+C3 C 0.7814(2) -0.09294(10) 0.2019(2)
+C4 C 0.9066(2) -0.10375(11) 0.1686(2)
+C5 C 0.8916(3) -0.07667(12) 0.0329(2)
+C6 C 0.7489(3) -0.03945(13) -0.0682(2)
+C7 C 0.6226(2) -0.02913(11) -0.0359(2)
+C8 C 0.3399(2) 0.03230(9) 0.02543(17)
+C9 C 0.3810(2) 0.1216(1) 0.05037(19)
+C10 C 0.2815(2) 0.18624(11) -0.0414(2)
+C11 C 0.1363(2) 0.16253(12) -0.1583(2)
+C12 C 0.0934(2) 0.07439(12) -0.1827(2)
+C13 C 0.1941(2) 0.00935(11) -0.09169(18)
+C14 C 0.3761(2) -0.15091(9) 0.10575(17)
+C15 C 0.3540(2) -0.19778(11) -0.0200(2)
+C16 C 0.2685(2) -0.27684(11) -0.0546(2)
+C17 C 0.2055(2) -0.30907(11) 0.0351(3)
+C18 C 0.2289(2) -0.26334(12) 0.1606(2)
+C19 C 0.3144(2) -0.18457(11) 0.1961(2)
+N2 N 0.39682(19) 0.05292(10) 0.43955(17)
+C20 C 0.2381(2) 0.04086(12) 0.3608(2)
+C21 C 0.1282(3) 0.07626(15) 0.3985(3)
+C22 C 0.1816(3) 0.12788(17) 0.5253(3)
+C23 C 0.3433(3) 0.14059(17) 0.6073(2)
+C24 C 0.4462(3) 0.10243(14) 0.5615(2)
+N3 N 0.66670(19) -0.0951(1) 0.54521(16)
+C25 C 0.5770(2) -0.14426(13) 0.5876(2)
+C26 C 0.6369(3) -0.21349(13) 0.6868(2)
+C27 C 0.7983(3) -0.23231(13) 0.7453(2)
+C28 C 0.8915(3) -0.18282(14) 0.7026(2)
+C29 C 0.8230(2) -0.11498(12) 0.6022(2)
+H1 H 0.796(3) -0.1072(16) 0.297(3)
+H2 H 1.001(4) -0.129(2) 0.232(3)
+H3 H 0.985(4) -0.0836(18) 0.007(3)
+H4 H 0.740(3) -0.0234(19) -0.154(3)
+H5 H 0.532(3) -0.005(2) -0.101(3)
+H6 H 0.487(3) 0.1366(19) 0.138(3)
+H7 H 0.312(3) 0.2491(17) -0.027(3)
+H8 H 0.069(4) 0.202(2) -0.222(4)
+H9 H -0.004(3) 0.0558(19) -0.264(3)
+H10 H 0.150(3) -0.0475(17) -0.119(3)
+H11 H 0.401(3) -0.1759(18) -0.082(3)
+H12 H 0.256(3) -0.304(2) -0.136(3)
+H13 H 0.149(4) -0.364(2) 0.018(3)
+H14 H 0.184(4) -0.281(2) 0.223(4)
+H15 H 0.335(3) -0.1515(18) 0.295(3)
+H16 H 0.206(3) 0.0114(18) 0.269(2)
+H17 H 0.026(4) 0.062(3) 0.351(4)
+H18 H 0.115(4) 0.155(2) 0.545(4)
+H19 H 0.381(4) 0.171(2) 0.697(4)
+H20 H 0.556(3) 0.110(2) 0.610(3)
+H21 H 0.473(4) -0.131(2) 0.554(3)
+H22 H 0.564(3) -0.244(2) 0.718(3)
+H23 H 0.834(4) -0.281(3) 0.809(4)
+H24 H 0.999(4) -0.192(2) 0.737(4)
+H25 H 0.887(3) -0.0800(18) 0.568(3)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_distance
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Cu1 N1 2.013 1_555 1_555
+S1 C1 1.638 1_555 1_555
+C1 N1 1.168 1_555 1_555
+P1 Cu1 2.197 1_555 1_555
+C2 P1 1.825 1_555 1_555
+C3 C2 1.407 1_555 1_555
+C4 C3 1.380 1_555 1_555
+C5 C4 1.394 1_555 1_555
+C6 C5 1.393 1_555 1_555
+C7 C2 1.399 1_555 1_555
+C8 P1 1.826 1_555 1_555
+C9 C8 1.402 1_555 1_555
+C10 C9 1.389 1_555 1_555
+C11 C10 1.398 1_555 1_555
+C12 C11 1.388 1_555 1_555
+C13 C8 1.399 1_555 1_555
+C14 P1 1.831 1_555 1_555
+C15 C14 1.402 1_555 1_555
+C16 C15 1.400 1_555 1_555
+C17 C16 1.390 1_555 1_555
+C18 C17 1.388 1_555 1_555
+C19 C14 1.395 1_555 1_555
+N2 Cu1 2.091 1_555 1_555
+C20 N2 1.354 1_555 1_555
+C21 C20 1.370 1_555 1_555
+C22 C21 1.401 1_555 1_555
+C23 C22 1.382 1_555 1_555
+C24 N2 1.347 1_555 1_555
+N3 Cu1 2.070 1_555 1_555
+C25 N3 1.340 1_555 1_555
+C26 C25 1.392 1_555 1_555
+C27 C26 1.390 1_555 1_555
+C28 C27 1.371 1_555 1_555
+C29 N3 1.352 1_555 1_555
+H1 C3 0.945 1_555 1_555
+H2 C4 0.915 1_555 1_555
+H3 C5 1.035 1_555 1_555
+H4 C6 0.879 1_555 1_555
+H5 C7 0.891 1_555 1_555
+H6 C9 1.022 1_555 1_555
+H7 C10 0.989 1_555 1_555
+H8 C11 0.902 1_555 1_555
+H9 C12 0.961 1_555 1_555
+H10 C13 0.944 1_555 1_555
+H11 C15 0.983 1_555 1_555
+H12 C16 0.889 1_555 1_555
+H13 C17 0.962 1_555 1_555
+H14 C18 0.952 1_555 1_555
+H15 C19 1.067 1_555 1_555
+H16 C20 0.958 1_555 1_555
+H17 C21 0.888 1_555 1_555
+H18 C22 0.849 1_555 1_555
+H19 C23 0.942 1_555 1_555
+H20 C24 0.931 1_555 1_555
+H21 C25 0.903 1_555 1_555
+H22 C26 0.995 1_555 1_555
+H23 C27 0.942 1_555 1_555
+H24 C28 0.921 1_555 1_555
+H25 C29 0.981 1_555 1_555
+C6 C7 1.383 1_555 1_555
+C12 C13 1.395 1_555 1_555
+C18 C19 1.396 1_555 1_555
+C23 C24 1.383 1_555 1_555
+C28 C29 1.391 1_555 1_555
+#END

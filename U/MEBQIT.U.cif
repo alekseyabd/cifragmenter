@@ -1,0 +1,105 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_MEBQIT
+_audit_creation_date 2000-10-09
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD MEBQIT
+_chemical_formula_sum 'C20 H44 Cl5 N1 O1 U1'
+_chemical_formula_moiety
+;
+C16 H36 N1 1+,C4 H8 Cl5 O1 U1 1-
+;
+_journal_coden_Cambridge 155
+_journal_volume 279
+_journal_year 1998
+_journal_page_first 210
+_journal_name_full 'Inorg.Chim.Acta '
+loop_
+_publ_author_name
+"O.Maury"
+"M.Ephritikhine"
+"M.Nierlich"
+"M.Lance"
+"E.Samuel"
+_chemical_name_systematic
+;
+Tetra-n-butylammonium pentachloro-(tetrahydrofuran)-uranium(iv)
+;
+_cell_volume   1537.803
+_exptl_crystal_colour 'pale green'
+_exptl_crystal_density_diffrn 1.576
+_diffrn_ambient_temperature 243.15
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.035
+_refine_ls_wR_factor_gt 0.035
+_symmetry_cell_setting triclinic
+_symmetry_space_group_name_H-M 'P -1'
+_symmetry_Int_Tables_number 2
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a 11.427(4)
+_cell_length_b 12.103(3)
+_cell_length_c 12.889(4)
+_cell_angle_alpha 73.47(2)
+_cell_angle_beta 64.43(2)
+_cell_angle_gamma 86.40(2)
+_cell_formula_units_Z 2
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+Cl 0.99
+N 0.68
+O 0.68
+U 1.58
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+U1 U 0.18019(5) 0.19750(5) 0.18995(5)
+Cl1 Cl 0.3848(3) 0.1046(3) 0.0670(3)
+Cl2 Cl 0.0433(3) 0.0087(3) 0.2383(3)
+Cl3 Cl 0.3312(3) 0.3663(3) 0.1622(4)
+Cl4 Cl -0.0150(4) 0.2689(4) 0.3490(5)
+Cl5 Cl 0.1334(4) 0.3105(4) 0.0106(4)
+O1 O 0.2250(9) 0.0931(8) 0.3577(8)
+N1 N 0.2107(9) 0.7266(8) 0.0582(9)
+C1 C 0.070(2) 0.707(2) 0.159(2)
+C2 C 0.024(2) 0.597(2) 0.237(2)
+C3 C -0.118(2) 0.586(2) 0.332(2)
+C4 C -0.152(4) 0.622(3) 0.422(3)
+C5 C 0.311(1) 0.676(2) 0.101(2)
+C6 C 0.313(2) 0.712(1) 0.200(1)
+C7 C 0.409(2) 0.661(2) 0.247(2)
+C8 C 0.413(2) 0.671(2) 0.347(2)
+C9 C 0.242(2) 0.857(1) -0.011(1)
+C10 C 0.181(2) 0.918(2) -0.078(2)
+C11 C 0.207(1) 1.044(1) -0.128(1)
+C12 C 0.332(2) 1.088(2) -0.220(2)
+C13 C 0.213(2) 0.658(1) -0.035(1)
+C14 C 0.321(2) 0.676(1) -0.146(1)
+C15 C 0.318(2) 0.609(2) -0.223(2)
+C16 C 0.410(2) 0.635(2) -0.343(2)
+C17 C 0.229(2) 0.143(2) 0.450(2)
+C18 C 0.329(2) 0.065(2) 0.483(2)
+C19 C 0.302(2) -0.045(2) 0.482(2)
+C20 C 0.245(2) -0.028(2) 0.392(2)
+#END

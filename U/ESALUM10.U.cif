@@ -1,0 +1,106 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_ESALUM10
+_audit_creation_date 1974-03-25
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD ESALUM10
+_chemical_formula_sum 'C17 H18 N2 O5 U1'
+_chemical_formula_moiety
+;
+C17 H18 N2 O5 U1
+;
+_journal_coden_Cambridge 186
+_journal_year 1973
+_journal_page_first 2331
+_journal_name_full 'J.Chem.Soc.,Dalton Trans. '
+loop_
+_publ_author_name
+"G.Bandoli"
+"D.A.Clemente"
+"U.Croatto"
+"M.Vidali"
+"P.A.Vigato"
+_chemical_name_systematic
+;
+(N,N'-Ethylene-bis(salicylideneiminato))(methanol)-dioxouranium
+;
+_cell_volume   1779.207
+_exptl_crystal_density_diffrn 2.12
+_diffrn_ambient_temperature ?
+_diffrn_special_details
+;
+The study was carried out at room temperature,in the range 283-303K
+
+;
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.055
+_refine_ls_wR_factor_gt 0.055
+_symmetry_cell_setting monoclinic
+_symmetry_space_group_name_H-M 'P 1 1 21/n'
+_symmetry_Int_Tables_number 14
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2-y,1/2+z
+3 -x,-y,-z
+4 -1/2+x,-1/2+y,-1/2-z
+_cell_length_a 18.695(15)
+_cell_length_b 9.012(9)
+_cell_length_c 10.652(10)
+_cell_angle_alpha 90
+_cell_angle_beta 90
+_cell_angle_gamma 97.52(5)
+_cell_formula_units_Z 4
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+N 0.68
+O 0.68
+U 1.50
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+C1 C 0.21000 -0.20790 0.41480
+C2 C 0.21050 -0.08490 0.33280
+C3 C -0.01990 -0.78480 0.34400
+C4 C -0.06800 -0.89350 0.40740
+C5 C -0.13380 -0.94890 0.35180
+C6 C -0.14580 -0.90080 0.23060
+C7 C -0.09970 -0.79010 0.16800
+C8 C -0.03560 -0.73270 0.22430
+C9 C -0.04970 -0.19870 0.09380
+C10 C 0.16890 -0.43790 0.51440
+C11 C 0.16020 -0.59850 0.45780
+C12 C 0.04530 -0.74060 0.40890
+C13 C 0.15150 -0.05770 0.25630
+C14 C 0.15440 0.07810 0.18830
+C15 C 0.21340 0.18330 0.19740
+C16 C 0.27450 0.16230 0.27080
+C17 C 0.27010 0.03040 0.34220
+N1 N 0.16310 -0.33140 0.41200
+N2 N 0.09400 -0.62310 0.38070
+O1 O -0.00530 -0.39680 0.34720
+O2 O 0.13920 -0.42210 0.13760
+O3 O 0.09520 -0.15730 0.25280
+O4 O 0.00950 -0.63240 0.16330
+O5 O -0.00880 -0.32430 0.07640
+U1 U 0.06710 -0.40700 0.24280
+#END

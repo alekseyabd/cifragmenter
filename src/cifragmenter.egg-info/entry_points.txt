@@ -1,0 +1,2 @@
+[console_scripts]
+cifragmenter = cifragmenter.cli:app

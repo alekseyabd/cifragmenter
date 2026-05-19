@@ -1,0 +1,196 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_ABOPEP
+_audit_creation_date 2016-11-24
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD ABOPEP
+_database_code_depnum_ccdc_archive 'CCDC 1518940'
+_chemical_formula_sum 'C44 H58 Cl2 O2 Si2 U1'
+_chemical_formula_moiety
+;
+C44 H58 Cl2 O2 Si2 U1
+;
+_journal_coden_Cambridge 1078
+_journal_year 2016
+_journal_name_full 'CSD Communication(Private Communication) '
+loop_
+_publ_author_name
+"Lei Zhang"
+"Bo Fang"
+"Guohua Hou"
+"Guofu Zi"
+"Wanjian Ding"
+"M.D.Walter"
+_chemical_name_systematic
+;
+bis(\h^5^-pentamethylcyclopentadienyl)-(1,6-bis(4-chlorophenyl)-2,5-bis(trimet
+hylsilyl)hexa-2,3,4-triene-1,6-diolato)-uranium unknown solvate
+;
+_cell_volume   4927.056
+_exptl_crystal_colour 'brown'
+_exptl_crystal_density_diffrn 1.326
+_exptl_crystal_description 'block'
+_diffrn_ambient_temperature 100
+_refine_special_details
+;
+Disordered solvent molecules were not modelled and the disordered density was 
+taken into account using the SQUEEZE/PLATON procedure.
+;
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.0454
+_refine_ls_wR_factor_gt 0.0454
+_symmetry_cell_setting monoclinic
+_symmetry_space_group_name_H-M 'P 21/n'
+_symmetry_Int_Tables_number 14
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2-z
+3 -x,-y,-z
+4 -1/2+x,-1/2-y,-1/2+z
+_cell_length_a 23.144(13)
+_cell_length_b 9.884(5)
+_cell_length_c 24.028(13)
+_cell_angle_alpha 90
+_cell_angle_beta 116.312(10)
+_cell_angle_gamma 90
+_cell_formula_units_Z 4
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+H 0.23
+Cl 0.99
+O 0.68
+Si 1.20
+U 1.96
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+C1 C 0.4503(3) 0.9215(7) 0.0604(4)
+C2 C 0.4338(4) 0.8540(7) 0.0029(4)
+C3 C 0.3718(4) 0.8995(7) -0.0406(4)
+C4 C 0.3499(3) 0.9939(6) -0.0094(3)
+C5 C 0.3986(4) 1.0071(6) 0.0518(4)
+C6 C 0.5142(4) 0.9217(8) 0.1161(4)
+H1 H 0.53980 0.99810 0.11350
+H2 H 0.53680 0.83690 0.11760
+H3 H 0.50790 0.93030 0.15360
+C7 C 0.4789(5) 0.7752(7) -0.0146(4)
+H4 H 0.51470 0.73990 0.02300
+H5 H 0.49590 0.83470 -0.03650
+H6 H 0.45560 0.69980 -0.04170
+C8 C 0.3393(4) 0.8620(8) -0.1086(4)
+H7 H 0.35930 0.91240 -0.13070
+H8 H 0.29340 0.88470 -0.12610
+H9 H 0.34420 0.76470 -0.11310
+C9 C 0.2862(4) 1.0663(7) -0.0389(4)
+H10 H 0.27000 1.07990 -0.00790
+H11 H 0.25530 1.01200 -0.07330
+H12 H 0.29190 1.15430 -0.05460
+C10 C 0.3990(4) 1.1082(7) 0.0987(4)
+H13 H 0.35590 1.14760 0.08430
+H14 H 0.43010 1.18010 0.10370
+H15 H 0.41120 1.06300 0.13860
+C11 C 0.3780(3) 0.4847(6) 0.0479(3)
+C12 C 0.3277(4) 0.4860(6) 0.0661(3)
+C13 C 0.3522(4) 0.5508(6) 0.1246(3)
+C14 C 0.4161(4) 0.5924(6) 0.1419(3)
+C15 C 0.4321(3) 0.5487(7) 0.0945(3)
+C16 C 0.3735(4) 0.4230(7) -0.0112(3)
+H16 H 0.40190 0.47210 -0.02460
+H17 H 0.32890 0.42890 -0.04360
+H18 H 0.38670 0.32780 -0.00390
+C17 C 0.2630(4) 0.4169(7) 0.0339(4)
+H19 H 0.26380 0.33210 0.05540
+H20 H 0.25370 0.39740 -0.00920
+H21 H 0.22940 0.47620 0.03460
+C18 C 0.3154(5) 0.5623(8) 0.1636(4)
+H22 H 0.30760 0.47160 0.17530
+H23 H 0.27410 0.60770 0.13940
+H24 H 0.34090 0.61490 0.20110
+C19 C 0.4595(5) 0.6636(8) 0.2008(4)
+H25 H 0.45360 0.76160 0.19470
+H26 H 0.50440 0.64030 0.21190
+H27 H 0.44870 0.63550 0.23420
+C20 C 0.5003(4) 0.5474(8) 0.1002(4)
+H28 H 0.52520 0.47570 0.12910
+H29 H 0.52080 0.63510 0.11600
+H30 H 0.49870 0.53050 0.05940
+C21 C 0.2000(4) 0.9098(7) 0.0784(4)
+C22 C 0.1823(4) 0.8281(7) 0.0308(3)
+C23 C 0.1655(3) 0.7544(7) -0.0180(3)
+C24 C 0.1514(3) 0.6819(7) -0.0673(3)
+C25 C 0.2708(3) 0.9539(7) 0.1107(3)
+H31 H 0.27380 1.04360 0.09290
+C26 C 0.2961(4) 0.9733(7) 0.1808(3)
+C27 C 0.3274(4) 1.0907(8) 0.2095(4)
+H32 H 0.33430 1.15940 0.18540
+C28 C 0.3492(5) 1.1104(9) 0.2728(4)
+H33 H 0.36970 1.19260 0.29190
+C29 C 0.3405(4) 1.0077(9) 0.3075(4)
+C30 C 0.3109(4) 0.8913(8) 0.2813(4)
+H34 H 0.30520 0.82180 0.30570
+C31 C 0.2887(4) 0.8746(7) 0.2170(4)
+H35 H 0.26790 0.79250 0.19810
+C32 C 0.2053(3) 0.6428(7) -0.0855(3)
+H36 H 0.20860 0.54190 -0.08450
+C33 C 0.1919(3) 0.6892(7) -0.1499(3)
+C34 C 0.1643(4) 0.8116(7) -0.1739(4)
+H37 H 0.15090 0.86890 -0.15000
+C35 C 0.1555(4) 0.8542(8) -0.2325(4)
+H38 H 0.13660 0.93960 -0.24850
+C36 C 0.1748(4) 0.7695(8) -0.2664(4)
+C37 C 0.2024(4) 0.6444(8) -0.2450(4)
+H39 H 0.21510 0.58750 -0.26950
+C38 C 0.2111(4) 0.6044(7) -0.1858(4)
+H40 H 0.23020 0.51910 -0.16980
+C39 C 0.1521(4) 1.0201(8) 0.1742(4)
+H41 H 0.11870 1.07700 0.17690
+H42 H 0.19410 1.06430 0.19590
+H43 H 0.15310 0.93210 0.19340
+C40 C 0.1219(4) 1.1633(8) 0.0510(4)
+H44 H 0.11520 1.15000 0.00820
+H45 H 0.16030 1.21930 0.07330
+H46 H 0.08420 1.20870 0.05100
+C41 C 0.0599(4) 0.8878(8) 0.0540(4)
+H47 H 0.04470 0.88660 0.00890
+H48 H 0.02610 0.92500 0.06360
+H49 H 0.07020 0.79550 0.07030
+C42 C 0.0080(4) 0.7502(8) -0.1248(4)
+H50 H -0.03530 0.72020 -0.15400
+H51 H 0.02020 0.82930 -0.14190
+H52 H 0.00820 0.77440 -0.08520
+C43 C 0.0502(4) 0.5400(7) -0.1899(3)
+H53 H 0.08000 0.46500 -0.18410
+H54 H 0.05650 0.61020 -0.21550
+H55 H 0.00570 0.50670 -0.21070
+C44 C 0.0560(5) 0.4765(9) -0.0636(4)
+H56 H 0.05560 0.51660 -0.02650
+H57 H 0.09180 0.41230 -0.05120
+H58 H 0.01520 0.42890 -0.08750
+Cl1 Cl 0.36709(13) 1.0332(3) 0.38732(11)
+Cl2 Cl 0.16608(11) 0.8221(3) -0.3396(1)
+O1 O 0.3098(2) 0.8640(4) 0.0978(2)
+O2 O 0.2653(2) 0.6951(4) -0.0416(2)
+Si1 Si 0.13333(11) 0.9950(2) 0.09047(11)
+Si2 Si 0.06601(10) 0.6126(2) -0.11238(10)
+U1 U 0.34389(2) 0.75425(3) 0.04218(2)
+#END

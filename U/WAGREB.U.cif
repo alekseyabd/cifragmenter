@@ -1,0 +1,95 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_WAGREB
+_audit_creation_date 1993-10-28
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD WAGREB
+_chemical_formula_sum 'C12 H24 Cl4 O3 U1'
+_chemical_formula_moiety
+;
+C12 H24 Cl4 O3 U1
+;
+_journal_coden_Cambridge 155
+_journal_volume 204
+_journal_year 1993
+_journal_page_first 251
+_journal_name_full 'Inorg.Chim.Acta '
+loop_
+_publ_author_name
+"W.G.van der Sluys"
+"J.M.Berg"
+"D.Barnhardt"
+"N.N.Sauer"
+_chemical_name_systematic
+;
+tris(Tetrahydrofuran-O)-tetrachloro-uranium
+;
+_cell_volume    938.428
+_exptl_crystal_colour 'pale green'
+_exptl_crystal_density_diffrn 2.11
+_diffrn_ambient_temperature 203.15
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.0266
+_refine_ls_wR_factor_gt 0.0266
+_symmetry_cell_setting monoclinic
+_symmetry_space_group_name_H-M 'P 21'
+_symmetry_Int_Tables_number 4
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,-z
+_cell_length_a 7.835(1)
+_cell_length_b 14.428(1)
+_cell_length_c 8.456(1)
+_cell_angle_alpha 90
+_cell_angle_beta 100.97(1)
+_cell_angle_gamma 90
+_cell_formula_units_Z 2
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+Cl 0.99
+O 0.68
+U 1.58
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+U1 U 0.1182(1) 0.8824(1) 0.8336(1)
+Cl1 Cl 0.2585(3) 0.9609(2) 0.6111(3)
+Cl2 Cl 0.4303(4) 0.8483(2) 0.9929(4)
+Cl3 Cl 0.1406(5) 0.7127(2) 0.7395(4)
+Cl4 Cl -0.0660(4) 0.8297(2) 1.0394(3)
+O1 O -0.0782(9) 1.0239(5) 0.7832(9)
+C1 C -0.1069(17) 1.0802(10) 0.6379(16)
+C2 C -0.2247(22) 1.1576(12) 0.6723(20)
+C3 C -0.3184(17) 1.1209(10) 0.7985(20)
+C4 C -0.1789(20) 1.0620(11) 0.8987(17)
+O2 O 0.1938(10) 1.0096(5) 1.0329(9)
+C5 C 0.2242(18) 0.9987(9) 1.2085(13)
+C6 C 0.3543(38) 1.0729(16) 1.2666(19)
+C7 C 0.3996(32) 1.1164(21) 1.1384(22)
+C8 C 0.2866(19) 1.0900(9) 0.9897(17)
+O3 O -0.1303(9) 0.8631(5) 0.611(1)
+C9 C -0.1218(15) 0.8348(10) 0.4481(14)
+C10 C -0.2796(19) 0.7737(12) 0.3967(19)
+C11 C -0.4105(16) 0.8169(15) 0.4855(22)
+C12 C -0.3112(13) 0.8612(9) 0.6287(17)
+#END

@@ -1,0 +1,103 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_BNZUAL
+_audit_creation_date 1972-10-08
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD BNZUAL
+_database_code_depnum_ccdc_archive 'CCDC 1112726'
+_chemical_formula_sum 'C6 H6 Al3 Cl12 U1'
+_chemical_formula_moiety
+;
+C6 H6 Al3 Cl12 U1
+;
+_journal_coden_Cambridge 155
+_journal_volume 5
+_journal_year 1971
+_journal_page_first 439
+_journal_name_full 'Inorg.Chim.Acta '
+loop_
+_publ_author_name
+"M.Cesari"
+"U.Pedretti"
+"A.Zazzetta"
+"G.Lugli"
+"W.Marconi"
+_chemical_name_systematic
+;
+hexakis(\m-chloro)-(\h^6^-Benzene)-hexachloro-tri-aluminium(iii)-uranium(iii)
+;
+_cell_volume   1426.075
+_exptl_crystal_density_diffrn 1.914
+_diffrn_ambient_temperature ?
+_diffrn_special_details
+;
+The study was carried out at room temperature,in the range 283-303K
+
+;
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.109
+_refine_ls_wR_factor_gt 0.109
+_symmetry_cell_setting triclinic
+_symmetry_space_group_name_H-M 'P -1'
+_symmetry_Int_Tables_number 2
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a 9.47(2)
+_cell_length_b 10.81(2)
+_cell_length_c 16.79(2)
+_cell_angle_alpha 98.7(3)
+_cell_angle_beta 86.5(3)
+_cell_angle_gamma 122.9(3)
+_cell_formula_units_Z 2
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+Al 1.25
+Cl 0.99
+U 1.85
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Al1 Al 0.06320 -0.25940 0.23420
+Al2 Al -0.16870 0.18960 0.12420
+Al3 Al -0.30380 -0.06370 0.38220
+Cl1 Cl 0.24980 -0.30460 0.22480
+Cl2 Cl -0.04540 0.12110 0.41180
+Cl3 Cl -0.36070 -0.23650 0.44950
+Cl4 Cl -0.46700 0.00860 0.39010
+Cl5 Cl 0.09110 -0.12330 0.14120
+Cl6 Cl -0.18330 -0.44120 0.23440
+Cl7 Cl 0.10520 -0.09550 0.33950
+Cl8 Cl -0.02480 0.08680 0.09060
+Cl9 Cl -0.08670 0.36500 0.05860
+Cl10 Cl -0.42610 0.02430 0.11200
+Cl11 Cl -0.09670 0.25850 0.24910
+Cl12 Cl -0.27520 -0.13700 0.25710
+C1 C 0.40150 0.27680 0.18790
+C2 C 0.42890 0.22370 0.25130
+C3 C 0.40100 0.26650 0.33080
+C4 C 0.34570 0.36260 0.34590
+C5 C 0.31770 0.41680 0.28300
+C6 C 0.34570 0.37380 0.20280
+U1 U 0.06780 0.09710 0.25220
+#END

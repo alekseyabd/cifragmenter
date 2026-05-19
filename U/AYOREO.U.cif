@@ -1,0 +1,179 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_AYOREO
+_audit_creation_date 2021-07-18
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD AYOREO
+_database_code_depnum_ccdc_archive 'CCDC 2083376'
+_chemical_formula_sum 'C29 H41 N3 O4 S2 U1'
+_chemical_formula_moiety
+;
+C29 H41 N3 O4 S2 U1
+;
+_journal_coden_Cambridge 9
+_journal_volume 60
+_journal_year 2021
+_journal_page_first 11435
+_journal_name_full 'Inorg.Chem. '
+loop_
+_publ_author_name
+"T.Takeyama"
+"S.Tsushima"
+"K.Takao"
+_chemical_name_systematic
+;
+(2,2'-{(methylazanediyl)bis[(ethane-2,1-diyl)(azanylylidene)methanylylidene]}b
+is[6-t-butyl-4-(methylsulfanyl)phenolato])-dioxo-uranium
+;
+_cell_volume   3141.896
+_exptl_crystal_colour 'red'
+_exptl_crystal_density_diffrn 1.686
+_exptl_crystal_description 'plate'
+_diffrn_ambient_temperature 103
+_refine_special_details
+;
+C10B,C11A,C9A and C10A,C11B,C9B disordered over two sites with occupancies 
+0.6:0.4.
+;
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.0291
+_refine_ls_wR_factor_gt 0.0291
+_symmetry_cell_setting monoclinic
+_symmetry_space_group_name_H-M 'P 21/c'
+_symmetry_Int_Tables_number 14
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,1/2-z
+3 -x,-y,-z
+4 x,-1/2-y,-1/2+z
+_cell_length_a 15.7374(3)
+_cell_length_b 16.2170(3)
+_cell_length_c 12.3453(2)
+_cell_angle_alpha 90
+_cell_angle_beta 94.281(2)
+_cell_angle_gamma 90
+_cell_formula_units_Z 4
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+H 0.23
+N 0.68
+O 0.68
+S 1.02
+U 1.96
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+U1 U 0.32385(2) 0.60196(2) 0.50428(2)
+S1 S 0.37544(5) 0.41577(5) -0.05968(6)
+S2 S 0.07859(6) 0.62186(5) 1.02218(6)
+O1 O 0.38186(13) 0.55557(13) 0.61849(15)
+O2 O 0.31233(12) 0.48774(11) 0.39927(14)
+O3 O 0.20455(13) 0.57142(12) 0.58439(15)
+O4 O 0.27619(14) 0.65696(12) 0.38998(15)
+N1 N 0.46004(15) 0.58259(15) 0.4056(2)
+N2 N 0.27902(17) 0.72725(14) 0.61202(19)
+C1 C 0.26268(18) 0.42877(17) 0.2270(2)
+C2 C 0.41699(18) 0.48051(18) 0.1447(2)
+H1 H 0.46821 0.49673 0.11826
+C3 C 0.40052(17) 0.49986(17) 0.2519(2)
+C4 C 0.13621(18) 0.51606(17) 0.7379(2)
+C5 C 0.32424(17) 0.47314(16) 0.2960(2)
+C6 C 0.28183(19) 0.41299(16) 0.1208(2)
+H2 H 0.24201 0.38456 0.07557
+C7 C 0.17801(18) 0.40047(17) 0.2675(2)
+N3 N 0.4378(2) 0.72275(17) 0.5298(2)
+C8 C 0.35825(19) 0.43777(17) 0.0782(2)
+C9 C 0.17662(19) 0.58093(17) 0.6832(2)
+C10 C 0.46585(18) 0.54693(18) 0.3139(2)
+H3 H 0.51794 0.55173 0.28349
+C11 C 0.15372(19) 0.67324(18) 0.8368(2)
+H4 H 0.15909 0.72516 0.86857
+C12 C 0.53661(19) 0.62648(19) 0.4515(3)
+H5 H 0.58229 0.62161 0.40328
+H6 H 0.55588 0.60323 0.52143
+C13 C 0.1951(2) 0.33859(19) 0.3615(2)
+H7 H 0.22496 0.29161 0.33608
+H8 H 0.14189 0.32108 0.38713
+H9 H 0.22906 0.36455 0.41964
+C14 C 0.10638(18) 0.53353(17) 0.8395(2)
+H10 H 0.07952 0.49172 0.87560
+C15 C 0.12792(19) 0.47574(19) 0.3034(2)
+H11 H 0.16064 0.50402 0.36071
+H12 H 0.07483 0.45789 0.32904
+H13 H 0.11698 0.51236 0.24287
+C16 C 0.18554(19) 0.65913(17) 0.7345(2)
+C17 C 0.2154(2) 0.39277(17) 0.6725(3)
+H14 H 0.24785 0.38885 0.74135
+H15 H 0.24455 0.42808 0.62506
+H16 H 0.20908 0.33888 0.64077
+C18 C 0.0816(2) 0.36968(19) 0.7640(3)
+H17 H 0.07472 0.31681 0.72948
+H18 H 0.02673 0.39159 0.77740
+H19 H 0.11537 0.36376 0.83159
+C19 C 0.12674(19) 0.42892(17) 0.6893(2)
+C20 C 0.0735(2) 0.43244(19) 0.5806(2)
+H20 H 0.09880 0.47078 0.53327
+H21 H 0.01669 0.45003 0.59243
+H22 H 0.07158 0.37870 0.54790
+C21 C 0.2288(2) 0.72841(18) 0.6887(2)
+H23 H 0.21880 0.77979 0.71874
+C22 C 0.0449(2) 0.72800(18) 1.0233(3)
+H24 H 0.00259 0.73735 0.96446
+H25 H 0.09301 0.76324 1.01499
+H26 H 0.02119 0.73996 1.09095
+C23 C 0.3181(2) 0.80779(18) 0.5884(2)
+H27 H 0.33776 0.83418 0.65619
+H28 H 0.27535 0.84314 0.55170
+C24 C 0.3436(2) 0.51304(18) -0.1216(2)
+H29 H 0.34343 0.50838 -0.19918
+H30 H 0.38298 0.55527 -0.09640
+H31 H 0.28745 0.52712 -0.10225
+C25 C 0.11509(19) 0.61112(17) 0.8895(2)
+C26 C 0.12126(19) 0.3573(2) 0.1780(2)
+H32 H 0.10981 0.39452 0.11818
+H33 H 0.06855 0.34125 0.20634
+H34 H 0.14995 0.30933 0.15359
+C27 C 0.5127(3) 0.7143(3) 0.4638(4)
+H35 H 0.49934 0.73837 0.39264
+H36 H 0.56057 0.74432 0.49869
+C28 C 0.4792(3) 0.7185(3) 0.6527(4)
+H37 H 0.43467 0.71830 0.70184
+H38 H 0.51513 0.76568 0.66720
+H39 H 0.51243 0.66911 0.66255
+C29 C 0.3942(3) 0.7982(3) 0.5163(4)
+H40 H 0.37322 0.80361 0.44070
+H41 H 0.43416 0.84280 0.53272
+H42? H 0.56349 0.65477 0.39383
+H43? H 0.57707 0.58705 0.48441
+H44? H 0.29693 0.82787 0.51743
+H45? H 0.30567 0.84839 0.64269
+C30? C 0.4292(6) 0.7702(5) 0.4037(6)
+H46? H 0.43255 0.72934 0.34787
+H47? H 0.47465 0.80920 0.39935
+H48? H 0.37545 0.79831 0.39387
+C31? C 0.5120(5) 0.6913(5) 0.5401(8)
+H49? H 0.55055 0.70591 0.59765
+C32? C 0.4075(6) 0.7920(5) 0.5913(7)
+H50? H 0.42790 0.78409 0.66665
+H51? H 0.43477 0.84138 0.56621
+#END

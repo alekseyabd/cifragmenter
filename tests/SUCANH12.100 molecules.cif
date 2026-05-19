@@ -1,0 +1,112 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_SUCANH12
+_audit_creation_date 2002-08-15
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD SUCANH12
+_database_code_depnum_ccdc_archive 'CCDC 171946'
+_chemical_formula_sum 'C4 H4 O3'
+_chemical_formula_moiety
+;
+C4 H4 O3
+;
+_journal_coden_Cambridge 1220
+_journal_volume 8
+_journal_year 2002
+_journal_page_first 1710
+_journal_name_full 'Chem.-Eur.J. '
+loop_
+_publ_author_name
+"V.Ferretti"
+"P.Gilli"
+"A.Gavezzotti"
+_chemical_name_systematic
+;
+Succinic anhydride
+;
+_chemical_melting_point 392
+_cell_volume    422.041
+_exptl_crystal_colour 'white'
+_exptl_crystal_density_diffrn 1.575
+_exptl_special_details
+;
+Melting point range 392-393K
+
+;
+_exptl_crystal_description 'prism'
+_exptl_crystal_preparation 'chloroform'
+_diffrn_ambient_temperature 100
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.0295
+_refine_ls_wR_factor_gt 0.0295
+_symmetry_cell_setting orthorhombic
+_symmetry_space_group_name_H-M 'P 21 21 21'
+_symmetry_Int_Tables_number 19
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,-y,1/2+z
+3 1/2+x,1/2-y,-z
+4 -x,1/2+y,1/2-z
+_cell_length_a 5.3548(1)
+_cell_length_b 6.8163(2)
+_cell_length_c 11.5628(3)
+_cell_angle_alpha 90
+_cell_angle_beta 90
+_cell_angle_gamma 90
+_cell_formula_units_Z 4
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+H 0.23
+O 0.68
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+O1 O -0.02060(9) 0.32016(8) 0.12920(5)
+O2 O 0.13497(13) 0.23929(9) 0.30259(5)
+O3 O -0.08836(12) 0.44191(10) -0.04748(5)
+C1 C 0.35836(12) 0.47540(9) 0.18126(6)
+C2 C 0.28705(12) 0.54059(10) 0.05953(6)
+C3 C 0.15756(12) 0.33366(9) 0.21580(6)
+C4 C 0.04433(13) 0.43753(10) 0.03599(6)
+H1 H 0.5185(29) 0.4083(20) 0.1854(11)
+H2 H 0.3456(36) 0.5777(24) 0.2352(14)
+H3 H 0.4064(26) 0.4991(19) 0.0002(11)
+H4 H 0.2592(31) 0.6700(24) 0.0525(12)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_distance
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+O1 C3 1.386 1_555 1_555
+O2 C3 1.198 1_555 1_555
+O3 C4 1.199 1_555 1_555
+C1 C2 1.525 1_555 1_555
+C2 C4 1.502 1_555 1_555
+C3 C1 1.500 1_555 1_555
+C4 O1 1.387 1_555 1_555
+H1 C1 0.973 1_555 1_555
+H2 C1 0.938 1_555 1_555
+H3 C2 0.979 1_555 1_555
+H4 C2 0.898 1_555 1_555
+#END

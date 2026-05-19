@@ -1,0 +1,107 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_CANFIG
+_audit_creation_date 1984-06-02
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD CANFIG
+_database_code_depnum_ccdc_archive 'CCDC 1120119'
+_chemical_formula_sum 'C4 H24 B4 U1'
+_chemical_formula_moiety
+;
+C4 H24 B4 U1
+;
+_journal_coden_Cambridge 9
+_journal_volume 22
+_journal_year 1983
+_journal_page_first 2351
+_journal_name_full 'Inorg.Chem. '
+loop_
+_publ_author_name
+"R.Shinomoto"
+"E.Gamp"
+"N.M.Edelstein"
+"D.H.Templeton"
+"A.Zalkin"
+_chemical_name_systematic
+;
+tetrakis(Methyltrihydroborato)-uranium(iv)
+;
+_chemical_melting_point 345
+_cell_volume   2675.767
+_exptl_crystal_colour 'violet'
+_exptl_crystal_density_diffrn 1.755
+_exptl_special_details
+;
+Melting point range 345-347K
+The twelve hydrogens of the BH3 entities are in close contact with the metal
+;
+_diffrn_ambient_temperature ?
+_diffrn_special_details
+;
+The study was carried out at room temperature,in the range 283-303K
+
+;
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.041
+_refine_ls_wR_factor_gt 0.041
+_symmetry_cell_setting monoclinic
+_symmetry_space_group_name_H-M 'P 21/n'
+_symmetry_Int_Tables_number 14
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2-z
+3 -x,-y,-z
+4 -1/2+x,-1/2-y,-1/2+z
+_cell_length_a 18.228(6)
+_cell_length_b 16.749(6)
+_cell_length_c 8.765(2)
+_cell_angle_alpha 90
+_cell_angle_beta 90.69(4)
+_cell_angle_gamma 90
+_cell_formula_units_Z 8
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+B 0.83
+U 1.58
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+U1 U 0.37224 0.17396 0.03540
+B1 B 0.23980 0.20530 0.07400
+B2 B 0.44950 0.27260 0.16900
+B3 B 0.40240 0.18050 -0.24100
+B4 B 0.39450 0.03560 0.13100
+C1 C 0.15240 0.22780 0.09200
+C2 C 0.50020 0.33880 0.26400
+C3 C 0.42290 0.18030 -0.41690
+C4 C 0.40920 -0.05030 0.20500
+U2 U 0.29978 0.50614 -0.02715
+B5 B 0.40490 0.44510 -0.16680
+B6 B 0.30700 0.46870 0.24100
+B7 B 0.17900 0.45880 -0.13200
+B8 B 0.30370 0.65070 -0.04500
+C5 C 0.47550 0.40840 -0.25300
+C6 C 0.31540 0.45050 0.42800
+C7 C 0.10130 0.42670 -0.20300
+C8 C 0.30260 0.75130 -0.07200
+#END

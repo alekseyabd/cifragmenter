@@ -1,0 +1,209 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_AKIRAP
+_audit_creation_date 2016-04-15
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD AKIRAP
+_database_code_depnum_ccdc_archive 'CCDC 1449997'
+_chemical_formula_sum 'C36 H63 O1 Si2 U1'
+_chemical_formula_moiety
+;
+C36 H63 O1 Si2 U1
+;
+_journal_coden_Cambridge 1475
+_journal_volume 7
+_journal_year 2016
+_journal_page_first 4624
+_journal_name_full 'Chemical Science '
+loop_
+_publ_author_name
+"N.Tsoureas"
+"A.F.R.Kilpatrick"
+"C.J.Inman"
+"F.Geoffrey N.Cloke"
+_chemical_name_systematic
+;
+(1,4-bis(triisopropylsilyl)cyclooctatetraenyl)-oxo-(pentamethylcyclopentadieny
+l)-uranium
+;
+_cell_volume   7283.664
+_exptl_crystal_colour 'brown red'
+_exptl_crystal_density_diffrn 1.47
+_exptl_special_details
+;
+Air-sensitive, Moisture-sensitive, Oxygen-sensitive
+
+;
+_exptl_crystal_description 'Plate'
+_exptl_crystal_preparation 'n-pentane/tetramethysilane or bis(trimethylsilyl) ether'
+_diffrn_ambient_temperature 173
+_refine_special_details
+;
+C27B and C27A disordered over two sites with occupancies 0.599:0.401; C36A 
+and C36B disordered over two sites with occupancies 0.673:0.327.
+;
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.0344
+_refine_ls_wR_factor_gt 0.0344
+_symmetry_cell_setting monoclinic
+_symmetry_space_group_name_H-M 'C 2/c'
+_symmetry_Int_Tables_number 15
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,y,1/2-z
+3 1/2+x,1/2+y,z
+4 1/2-x,1/2+y,1/2-z
+5 -x,-y,-z
+6 x,-y,-1/2+z
+7 -1/2-x,-1/2-y,-z
+8 -1/2+x,-1/2-y,-1/2+z
+_cell_length_a 38.0927(19)
+_cell_length_b 11.6377(6)
+_cell_length_c 16.7259(7)
+_cell_angle_alpha 90
+_cell_angle_beta 100.791(5)
+_cell_angle_gamma 90
+_cell_formula_units_Z 8
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+H 0.23
+O 0.68
+Si 1.20
+U 1.96
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+C1 C 0.09490(11) 0.2646(4) 0.3113(2)
+H1 H 0.07480 0.23160 0.27680
+C2 C 0.11971(11) 0.1796(4) 0.3483(2)
+C3 C 0.15171(11) 0.1962(4) 0.4058(2)
+H2 H 0.16510 0.12690 0.41340
+C4 C 0.16960(11) 0.2834(4) 0.4548(3)
+H3 H 0.19070 0.25470 0.48820
+C5 C 0.16525(11) 0.4026(4) 0.4690(2)
+C6 C 0.13985(12) 0.4802(4) 0.4256(3)
+H4 H 0.14290 0.55610 0.44660
+C7 C 0.11142(12) 0.4721(4) 0.3592(2)
+H5 H 0.10250 0.54550 0.34060
+C8 C 0.09284(12) 0.3833(4) 0.3133(2)
+H6 H 0.07390 0.41180 0.27300
+C9 C 0.03721(12) 0.3047(4) 0.5185(2)
+C10 C 0.05756(11) 0.3921(4) 0.5649(2)
+C11 C 0.05940(12) 0.4876(4) 0.5142(3)
+C12 C 0.04036(12) 0.4596(5) 0.4363(3)
+C13 C 0.02718(11) 0.3477(5) 0.4376(3)
+C14 C 0.00286(13) 0.2898(6) 0.3679(3)
+H7 H -0.00250 0.21170 0.38390
+H8 H 0.01470 0.28640 0.32070
+H9 H -0.01940 0.33370 0.35370
+C15 C 0.02599(14) 0.1938(5) 0.5517(3)
+H10 H 0.01220 0.14850 0.50730
+H11 H 0.01120 0.21000 0.59240
+H12 H 0.04720 0.15050 0.57700
+C16 C 0.07228(13) 0.3832(5) 0.6551(2)
+H13 H 0.06700 0.30690 0.67460
+H14 H 0.06120 0.44210 0.68410
+H15 H 0.09820 0.39480 0.66500
+C17 C 0.07484(14) 0.6044(5) 0.5393(3)
+H16 H 0.07260 0.65400 0.49130
+H17 H 0.10010 0.59630 0.56430
+H18 H 0.06180 0.63860 0.57860
+C18 C 0.02947(14) 0.5455(5) 0.3684(3)
+H19 H 0.04250 0.61760 0.38220
+H20 H 0.00370 0.55980 0.36110
+H21 H 0.03520 0.51470 0.31780
+C19 C 0.21834(16) 0.6238(7) 0.4304(4)
+H22 H 0.20570 0.68130 0.45710
+H23 H 0.20140 0.58590 0.38700
+H24 H 0.23710 0.66140 0.40710
+C20 C 0.23514(13) 0.5344(5) 0.4927(3)
+H25 H 0.25340 0.57520 0.53380
+C21 C 0.25497(16) 0.4464(6) 0.4514(4)
+H26 H 0.26620 0.38980 0.49150
+H27 H 0.27340 0.48500 0.42740
+H28 H 0.23810 0.40740 0.40850
+C22 C 0.20352(18) 0.2806(6) 0.6653(3)
+H29 H 0.18280 0.24920 0.62790
+H30 H 0.19530 0.32890 0.70610
+H31 H 0.21810 0.21740 0.69250
+C23 C 0.22592(14) 0.3527(5) 0.6176(3)
+H32 H 0.23590 0.29840 0.58130
+C24 C 0.25865(16) 0.4038(7) 0.6778(4)
+H33 H 0.27330 0.44960 0.64730
+H34 H 0.27310 0.34110 0.70600
+H35 H 0.25010 0.45280 0.71780
+C25 C 0.16189(18) 0.5430(8) 0.6682(4)
+H36 H 0.14860 0.47410 0.64680
+H37 H 0.14520 0.60200 0.67970
+H38 H 0.17860 0.52360 0.71840
+C26 C 0.08514(15) 0.0925(5) 0.1410(3)
+H39 H 0.06100 0.07290 0.14860
+H40 H 0.08740 0.07640 0.08460
+H41 H 0.08960 0.17430 0.15260
+C27 C 0.11236(12) 0.0208(5) 0.1988(2)
+H42 H 0.10800 -0.06110 0.18170
+C28 C 0.15009(15) 0.0487(6) 0.1884(3)
+H43 H 0.16710 0.00120 0.22570
+H44 H 0.15510 0.13010 0.20070
+H45 H 0.15260 0.03290 0.13220
+C29 C 0.1427(2) -0.1935(5) 0.3207(4)
+H46 H 0.14450 -0.17960 0.26390
+H47 H 0.12050 -0.23550 0.32270
+H48 H 0.16320 -0.23910 0.34730
+C30 C 0.14228(15) -0.0780(4) 0.3652(3)
+H49 H 0.16630 -0.04290 0.36550
+C31 C 0.14045(17) -0.0990(5) 0.4545(3)
+H50 H 0.14070 -0.02510 0.48270
+H51 H 0.16110 -0.14480 0.48010
+H52 H 0.11840 -0.14050 0.45800
+C32 C 0.05196(16) 0.0153(6) 0.4017(3)
+H53 H 0.06380 0.08590 0.42460
+H54 H 0.05990 -0.04930 0.43820
+H55 H 0.02600 0.02430 0.39570
+C33 C 0.06148(14) -0.0077(5) 0.3190(3)
+H56 H 0.04470 0.03630 0.27680
+C34 C 0.0548(3) -0.1397(9) 0.3037(6)
+H57 H 0.06000 -0.16030 0.25030
+H58 H 0.02980 -0.15760 0.30500
+H59 H 0.07040 -0.18360 0.34610
+O1 O 0.11091(9) 0.2052(3) 0.54899(18)
+Si1 Si 0.10869(3) 0.02801(12) 0.30966(7)
+Si2 Si 0.20167(3) 0.46905(13) 0.54945(8)
+U1 U 0.10061(2) 0.31062(2) 0.46706(2)
+C35 C 0.18251(14) 0.5882(6) 0.6059(4)
+C36 C 0.2095(3) 0.6907(12) 0.6290(9)
+H60 H 0.22000 0.71130 0.58170
+H61 H 0.22860 0.66740 0.67390
+H62 H 0.19690 0.75720 0.64570
+H63 H 0.16350 0.62220 0.56320
+H64? H 0.04880 0.05810 0.28780
+C37? C 0.0422(6) -0.1063(19) 0.2710(12)
+H65? H 0.04980 -0.11180 0.21830
+H66? H 0.01640 -0.09300 0.26230
+H67? H 0.04800 -0.17800 0.30130
+C38? C 0.2116(4) 0.6492(19) 0.6700(13)
+H68? H 0.22860 0.68840 0.64210
+H69? H 0.22420 0.59200 0.70770
+H70? H 0.20010 0.70560 0.70030
+H71? H 0.16820 0.64430 0.56780
+#END

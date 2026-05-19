@@ -1,0 +1,99 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_PAQMOJ
+_audit_creation_date 1998-10-19
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD PAQMOJ
+_chemical_formula_sum 'C9 H16 N4 O8 S1 U1'
+_chemical_formula_moiety
+;
+C5 H4 N3 O8 S1 U1 1-,C4 H12 N1 1+
+;
+_journal_coden_Cambridge 155
+_journal_volume 268
+_journal_year 1998
+_journal_page_first 163
+_journal_name_full 'Inorg.Chim.Acta '
+loop_
+_publ_author_name
+"D.J.Rose"
+"Qin Chen"
+"J.Zubieta"
+_chemical_name_systematic
+;
+Tetramethylammonium bis(nitrato-O,O')-dioxo-(pyridyl-2-thiolato)-uranium
+;
+_cell_volume   1773.493
+_exptl_crystal_density_diffrn 2.166
+_diffrn_ambient_temperature 253
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.0303
+_refine_ls_wR_factor_gt 0.0303
+_symmetry_cell_setting orthorhombic
+_symmetry_space_group_name_H-M 'P 21 21 21'
+_symmetry_Int_Tables_number 19
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,-y,1/2+z
+3 1/2+x,1/2-y,-z
+4 -x,1/2+y,1/2-z
+_cell_length_a 8.553(2)
+_cell_length_b 13.921(3)
+_cell_length_c 14.895(3)
+_cell_angle_alpha 90
+_cell_angle_beta 90
+_cell_angle_gamma 90
+_cell_formula_units_Z 4
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+N 0.68
+O 0.68
+S 1.02
+U 1.47
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+U1 U 0.62164(8) 0.30914(4) 0.19086(5)
+S1 S 0.5135(6) 0.1596(4) 0.3008(4)
+O1 O 0.5499(15) 0.3949(8) 0.2669(8)
+O2 O 0.6996(15) 0.2282(9) 0.1124(9)
+O3 O 0.8274(15) 0.2637(9) 0.305(1)
+O4 O 0.8914(16) 0.3771(8) 0.2159(8)
+O5 O 1.0494(17) 0.3324(10) 0.3228(10)
+O6 O 0.7091(16) 0.4432(9) 0.0889(9)
+O7 O 0.4692(14) 0.3967(9) 0.0733(10)
+O8 O 0.5634(15) 0.5161(9) -0.0092(9)
+N1 N 0.3566(16) 0.2360(9) 0.1691(9)
+N2 N 0.9292(19) 0.3265(12) 0.2826(12)
+N3 N 0.580(2) 0.4540(12) 0.0499(10)
+N4 N 0.0820(18) 0.5698(10) 0.0047(10)
+C1 C 0.3509(22) 0.1640(12) 0.2324(12)
+C2 C 0.2203(22) 0.1076(14) 0.2405(14)
+C3 C 0.0945(25) 0.1228(13) 0.1833(15)
+C4 C 0.1036(23) 0.1979(13) 0.1178(12)
+C5 C 0.2347(23) 0.2495(13) 0.1132(13)
+C6 C 0.1243(27) 0.5378(13) 0.0972(12)
+C7 C -0.0651(22) 0.6290(12) 0.0076(14)
+C8 C 0.2035(30) 0.6345(17) -0.0304(18)
+C9 C 0.0662(29) 0.4884(15) -0.0501(15)
+#END

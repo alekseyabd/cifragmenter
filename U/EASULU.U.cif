@@ -1,0 +1,114 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_EASULU
+_audit_creation_date 1976-02-16
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD EASULU
+_chemical_formula_sum 'C14 H22 Cl2 N4 O6 U1'
+_chemical_formula_moiety
+;
+C13 H20 N4 O6 U1,C1 H2 Cl2
+;
+_journal_coden_Cambridge 42
+_journal_volume 37
+_journal_year 1975
+_journal_page_first 1709
+_journal_name_full 'J.Inorg.Nucl.Chem. '
+loop_
+_publ_author_name
+"G.Bandoli"
+"D.A.Clemente"
+"M.B.Cingi"
+_chemical_name_systematic
+;
+((N-(2'-Dimethylaminoethyl)-2-aminoethyl)-salicylaldiminato)-dioxo-(nitrato-O)
+-uranium dichloromethane solvate
+;
+_cell_volume   2086.568
+_exptl_crystal_density_diffrn 2.07
+_exptl_special_details
+;
+Y-C12 SHOULD BE -.0584
+
+;
+_diffrn_ambient_temperature ?
+_diffrn_special_details
+;
+The study was carried out at room temperature,in the range 283-303K
+
+;
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.082
+_refine_ls_wR_factor_gt 0.082
+_symmetry_cell_setting orthorhombic
+_symmetry_space_group_name_H-M 'P b c 21'
+_symmetry_Int_Tables_number 29
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,z
+3 x,1/2-y,1/2+z
+4 -x,-y,1/2+z
+_cell_length_a 9.298(6)
+_cell_length_b 20.541(9)
+_cell_length_c 10.925(8)
+_cell_angle_alpha 90
+_cell_angle_beta 90
+_cell_angle_gamma 90
+_cell_formula_units_Z 4
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+Cl 0.99
+N 0.68
+O 0.68
+U 1.54
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Cl1 Cl 0.41420 0.16480 0.03220
+Cl2 Cl 0.44370 0.26200 0.22350
+C1 C -0.26060 0.13090 0.30570
+C2 C -0.07360 -0.10740 0.21280
+C3 C 0.08280 -0.11610 0.17910
+C4 C 0.30670 -0.05840 0.13290
+C5 C 0.25090 -0.08630 0.34110
+C6 C 0.32060 0.21780 0.13210
+C7 C -0.18110 0.18290 0.36780
+C8 C -0.26620 0.22020 0.45070
+C9 C -0.18650 0.26920 0.50960
+C10 C -0.04290 0.27770 0.49660
+C11 C 0.03580 0.24290 0.41460
+C12 C -0.03850 0.19330 0.34760
+C13 C -0.31440 0.03690 0.18450
+C14 C -0.27330 -0.03130 0.23170
+N1 N -0.20570 0.08350 0.23750
+N2 N -0.12180 -0.04160 0.19870
+N3 N 0.18710 -0.06610 0.22130
+N4 N 0.34490 0.08390 0.40210
+O1 O 0.02580 0.03310 0.40740
+O2 O 0.08770 0.06490 0.09390
+O3 O 0.04090 0.15880 0.27950
+O4 O 0.30530 0.06650 0.29730
+O5 O 0.45100 0.05980 0.44910
+O6 O 0.27620 0.11890 0.46850
+U1 U 0.05730 0.05040 0.25000
+#END

@@ -1,0 +1,159 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_AVUXIZ
+_audit_creation_date 2011-10-18
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD AVUXIZ
+_database_code_depnum_ccdc_archive 'CCDC 761976'
+_chemical_formula_sum 'C26 H29 Cl2 N5 O10 U1'
+_chemical_formula_moiety
+;
+C25 H27 N5 O10 U1,C1 H2 Cl2
+;
+_journal_coden_Cambridge 1528
+_journal_volume 9
+_journal_year 2010
+_journal_page_first 12029
+_journal_name_full 'IOP Conference Series: Materials Science and Engineering '
+loop_
+_publ_author_name
+"J.L.Lapka"
+"A.Paulenova"
+"L.N.Zakharov"
+"M.Yu.Alyapyshev"
+"V.A.Babain"
+_chemical_name_systematic
+;
+(N,N'-Diethyl-N,N'-bis(4-methylphenyl)pyridine-2,6-dicarboxamide)-bis(nitrato-
+O,O')-dioxo-uranium dichloromethane solvate
+;
+_cell_volume   6414.464
+_exptl_crystal_colour 'green'
+_exptl_crystal_density_diffrn 1.823
+_exptl_crystal_description 'block'
+_diffrn_ambient_temperature 173
+_refine_special_details
+;
+The SQUEEZE/PLATON program has been used to model some disordered 
+dichloromethane solvent molecules.
+;
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.0305
+_refine_ls_wR_factor_gt 0.0305
+_symmetry_cell_setting orthorhombic
+_symmetry_space_group_name_H-M 'P b c a'
+_symmetry_Int_Tables_number 61
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,-y,1/2+z
+3 -x,1/2+y,1/2-z
+4 1/2+x,1/2-y,-z
+5 -x,-y,-z
+6 -1/2+x,y,-1/2-z
+7 x,-1/2-y,-1/2+z
+8 -1/2-x,-1/2+y,z
+_cell_length_a 9.5842(5)
+_cell_length_b 24.5637(13)
+_cell_length_c 27.2465(15)
+_cell_angle_alpha 90
+_cell_angle_beta 90
+_cell_angle_gamma 90
+_cell_formula_units_Z 8
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+H 0.23
+N 0.68
+O 0.75
+U 1.51
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+U1 U 0.021851(16) 0.121467(6) 0.198768(5)
+O1 O 0.0203(3) 0.19586(11) 0.25555(10)
+O2 O -0.0386(3) 0.02909(12) 0.22636(10)
+O3 O -0.1575(3) 0.13195(13) 0.18831(11)
+O4 O 0.1946(3) 0.10024(12) 0.2105(1)
+O5 O 0.1995(4) 0.20127(14) 0.17500(12)
+O6 O -0.0073(3) 0.22254(18) 0.15661(13)
+O7 O 0.1534(4) 0.28425(13) 0.15363(13)
+O8 O 0.0684(4) 0.12608(13) 0.10718(11)
+O9 O 0.0156(4) 0.04660(14) 0.13464(12)
+O10 O 0.0650(5) 0.05684(18) 0.05734(13)
+N1 N -0.0030(3) 0.10256(14) 0.29454(11)
+N2 N 0.0509(3) 0.24126(13) 0.32581(12)
+N3 N 0.0335(3) -0.03942(14) 0.27466(13)
+N4 N 0.1158(4) 0.23792(14) 0.16151(12)
+N5 N 0.0497(5) 0.07589(18) 0.09838(14)
+C1 C -0.0142(4) 0.14321(16) 0.32618(14)
+C2 C -0.0631(5) 0.13478(17) 0.37372(15)
+H1 H -0.07760 0.16460 0.39530
+C3 C -0.0902(5) 0.08213(18) 0.38884(15)
+H2 H -0.12510 0.07560 0.42090
+C4 C -0.0665(5) 0.03892(17) 0.35724(15)
+H3 H -0.07980 0.00240 0.36760
+C5 C -0.0224(4) 0.05088(17) 0.30988(14)
+C6 C 0.0206(4) 0.19615(17) 0.30151(14)
+C7 C -0.0075(4) 0.01143(16) 0.26851(14)
+C8 C 0.0694(4) 0.24419(16) 0.37825(15)
+C9 C 0.1776(5) 0.21738(19) 0.40046(16)
+H4 H 0.24440 0.19820 0.38130
+C10 C 0.1885(5) 0.2186(2) 0.45141(16)
+H5 H 0.26100 0.19860 0.46700
+C11 C 0.0963(5) 0.2480(2) 0.47956(16)
+C12 C -0.0083(5) 0.2764(2) 0.45544(18)
+H6 H -0.07110 0.29800 0.47420
+C13 C -0.0241(5) 0.27431(19) 0.40559(17)
+H7 H -0.09830 0.29330 0.39000
+C14 C 0.1088(7) 0.2509(3) 0.53534(18)
+H8 H 0.18780 0.22860 0.54610
+H9 H 0.02270 0.23720 0.55030
+H10 H 0.12380 0.28870 0.54540
+C15 C 0.0841(5) 0.29060(16) 0.29707(15)
+H11 H 0.06360 0.32320 0.31710
+H12 H 0.02380 0.29180 0.26760
+C16 C 0.2353(5) 0.2920(2) 0.28134(19)
+H13 H 0.25300 0.32520 0.26250
+H14 H 0.25560 0.26010 0.26090
+H15 H 0.29540 0.29150 0.31050
+C17 C 0.0937(4) -0.05909(16) 0.32026(15)
+C18 C 0.2092(4) -0.03336(18) 0.34025(15)
+H16 H 0.25130 -0.00360 0.32370
+C19 C 0.2625(5) -0.0514(2) 0.38439(17)
+H17 H 0.34120 -0.03350 0.39820
+C20 C 0.2025(5) -0.0955(2) 0.40927(17)
+C21 C 0.0909(6) -0.12234(18) 0.38690(18)
+H18 H 0.05190 -0.15360 0.40220
+C22 C 0.0365(5) -0.10440(18) 0.34311(17)
+H19 H -0.04010 -0.12290 0.32850
+C23 C 0.2581(8) -0.1128(3) 0.4588(2)
+H20 H 0.20450 -0.14410 0.47080
+H21 H 0.24930 -0.08260 0.48200
+H22 H 0.35660 -0.12300 0.45560
+C24 C 0.0373(5) -0.07593(18) 0.23168(16)
+H23 H -0.04220 -0.06750 0.20980
+H24 H 0.02740 -0.11410 0.24280
+C25 C 0.1725(5) -0.0699(2) 0.20335(18)
+H25 H 0.17190 -0.09460 0.17510
+H26 H 0.25140 -0.07880 0.22480
+H27 H 0.18180 -0.03220 0.19180
+#END

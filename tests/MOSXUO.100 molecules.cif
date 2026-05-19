@@ -1,0 +1,130 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_MOSXUO
+_audit_creation_date 2009-06-22
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD MOSXUO
+_database_code_depnum_ccdc_archive 'CCDC 731347'
+_chemical_formula_sum 'C9 H5 Cl2 N1 O1'
+_chemical_formula_moiety
+;
+C9 H5 Cl2 N1 O1
+;
+_journal_coeditor_code "IUCr LH2808"
+_journal_coden_Cambridge 1370
+_journal_volume 65
+_journal_year 2009
+_journal_page_first o1131
+_journal_name_full 'Acta Crystallogr.,Sect.E:Struct.Rep.Online '
+loop_
+_publ_author_name
+"S.W.Ng"
+_chemical_name_systematic
+;
+5,7-Dichloroquinolin-8-ol
+;
+_chemical_name_common
+;
+Chloroxine; DrugBank: DB01243
+;
+_cell_volume    843.765
+_exptl_crystal_colour 'colorless'
+_exptl_crystal_density_diffrn 1.685
+_exptl_special_details
+;
+Chloroxine is an antibacterial drug
+
+;
+_exptl_crystal_description 'plate'
+_diffrn_ambient_temperature 123
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.0398
+_refine_ls_wR_factor_gt 0.0398
+_symmetry_cell_setting monoclinic
+_symmetry_space_group_name_H-M 'P 2/c'
+_symmetry_Int_Tables_number 13
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,y,1/2-z
+3 -x,-y,-z
+4 x,-y,-1/2+z
+_cell_length_a 15.5726(3)
+_cell_length_b 3.8062(1)
+_cell_length_c 16.1269(3)
+_cell_angle_alpha 90
+_cell_angle_beta 118.029(1)
+_cell_angle_gamma 90
+_cell_formula_units_Z 4
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+H 0.23
+Cl 0.99
+N 0.68
+O 0.68
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Cl1 Cl 0.29367(4) 0.38966(13) 0.24587(3)
+Cl2 Cl 0.44255(4) 0.89258(14) 0.59720(3)
+O1 O 0.10638(11) 0.6233(4) 0.22642(10)
+N1 N 0.07459(12) 0.9357(4) 0.36439(11)
+H1 H 0.0565(14) 0.729(7) 0.220(2)
+C1 C 0.18119(14) 0.6852(5) 0.31223(13)
+C2 C 0.27416(15) 0.5885(5) 0.33230(13)
+C3 C 0.35486(14) 0.6504(5) 0.42003(14)
+H2 H 0.41800 0.57940 0.43160
+C4 C 0.34192(14) 0.8134(5) 0.48869(13)
+C5 C 0.24865(14) 0.9212(5) 0.47354(13)
+C6 C 0.16747(14) 0.8502(5) 0.38470(13)
+C7 C 0.23008(15) 1.0924(5) 0.54108(13)
+H3 H 0.28220 1.14620 0.60130
+C8 C 0.13659(15) 1.1807(5) 0.51946(14)
+H4 H 0.12300 1.29700 0.56410
+C9 C 0.06103(15) 1.0957(5) 0.42978(14)
+H5 H -0.00360 1.15740 0.41550
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_distance
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Cl1 C2 1.734 1_555 1_555
+Cl2 C4 1.741 1_555 1_555
+O1 H1 0.837 1_555 1_555
+N1 C6 1.364 1_555 1_555
+C1 O1 1.346 1_555 1_555
+C2 C1 1.377 1_555 1_555
+C3 C2 1.402 1_555 1_555
+H2 C3 0.950 1_555 1_555
+C4 C3 1.364 1_555 1_555
+C5 C4 1.416 1_555 1_555
+C6 C1 1.429 1_555 1_555
+C7 C5 1.411 1_555 1_555
+H3 C7 0.950 1_555 1_555
+C8 C7 1.370 1_555 1_555
+H4 C8 0.950 1_555 1_555
+C9 N1 1.318 1_555 1_555
+H5 C9 0.950 1_555 1_555
+C5 C6 1.422 1_555 1_555
+C8 C9 1.408 1_555 1_555
+#END

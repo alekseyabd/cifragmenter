@@ -1,0 +1,196 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_KACMOU
+_audit_creation_date 2020-11-04
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD KACMOU
+_database_code_depnum_ccdc_archive 'CCDC 2009212'
+_chemical_formula_sum 'C4 H20 La1 N19 O7'
+_chemical_formula_moiety
+;
+C4 H12 La1 N18 O5 1-,H4 N1 1+,2(H2 O1)
+;
+_journal_coden_Cambridge 9
+_journal_volume 59
+_journal_year 2020
+_journal_page_first 16109
+_journal_name_full 'Inorg.Chem. '
+loop_
+_publ_author_name
+"T.-A.D.Nguyen"
+"J.M.Veauthier"
+"D.E.Chavez"
+"B.C.Tappan"
+"A.H.Mueller"
+"B.L.Scott"
+"D.A.Parrish"
+_chemical_name_systematic
+;
+ammonium 
+bis[N-(1H-tetrazol-5-yl)-1H-tetrazol-5-aminato]-penta-aqua-lanthanum(iii) 
+dihydrate
+;
+_cell_volume    975.756
+_exptl_crystal_colour 'colorless'
+_exptl_crystal_density_diffrn 1.992
+_exptl_crystal_description 'thin plate'
+_exptl_crystal_preparation 'water'
+_diffrn_ambient_temperature 173
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.0245
+_refine_ls_wR_factor_gt 0.0245
+_symmetry_cell_setting monoclinic
+_symmetry_space_group_name_H-M 'P 21/m'
+_symmetry_Int_Tables_number 11
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,-z
+3 -x,-y,-z
+4 x,-1/2-y,z
+_cell_length_a 7.7684(8)
+_cell_length_b 12.9161(14)
+_cell_length_c 9.8982(11)
+_cell_angle_alpha 90
+_cell_angle_beta 100.742(2)
+_cell_angle_gamma 90
+_cell_formula_units_Z 2
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+H 0.23
+La 2.07
+N 0.68
+O 0.68
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+La1 La 0.31903(2) 0.25000 0.71718(2)
+N1 N 0.2844(3) 0.08312(15) 0.5507(2)
+N2 N 0.1780(3) 0.08321(16) 0.4250(2)
+N3 N 0.1435(3) -0.01108(16) 0.3834(2)
+N4 N 0.2263(3) -0.07825(16) 0.4793(2)
+C1 C 0.3104(3) -0.01765(19) 0.5795(3)
+N5 N 0.4106(4) -0.05892(17) 0.6950(3)
+H1 H 0.397(5) -0.118(3) 0.712(4)
+C2 C 0.5218(3) -0.00631(18) 0.7951(3)
+N6 N 0.5345(3) 0.09599(15) 0.8103(2)
+N7 N 0.6631(3) 0.10956(17) 0.9231(2)
+N8 N 0.7192(3) 0.01950(17) 0.9703(2)
+N9 N 0.6337(3) -0.05682(16) 0.8921(2)
+O1 O 0.5635(4) 0.25000 0.5830(3)
+H2 H 0.622(4) 0.1988(18) 0.565(4)
+O2 O 0.1246(2) 0.10341(13) 0.8086(2)
+H3 H 0.040(3) 0.076(2) 0.753(3)
+H4 H 0.167(4) 0.059(2) 0.869(3)
+O3 O 0.0095(3) 0.25000 0.5814(3)
+H5 H -0.052(4) 0.1977(17) 0.552(3)
+O4 O 0.3540(4) 0.25000 0.9759(3)
+H6 H 0.360(4) 0.1951(15) 1.023(3)
+N10 N -0.0328(4) 0.25000 -0.0291(4)
+H7 H 0.013(6) 0.25000 0.0612(15)
+H8 H 0.013(4) 0.1991(19) -0.073(3)
+H9 H -0.1498(15) 0.25000 -0.051(5)
+O5 O 0.3138(4) -0.25000 0.7933(3)
+H10 H 0.316(5) -0.25000 0.8798(12)
+H11 H 0.2032(19) -0.25000 0.759(4)
+O6 O 0.0438(4) 0.25000 0.2563(3)
+H12 H 0.082(5) 0.1948(18) 0.298(4)
+H2C H 0.622(4) 0.3012(18) 0.565(4)
+H5C H -0.052(4) 0.3023(17) 0.552(3)
+H6C H 0.360(4) 0.3049(15) 1.023(3)
+N1C N 0.2844(3) 0.41688(15) 0.5507(2)
+N2C N 0.1780(3) 0.41679(16) 0.4250(2)
+N3C N 0.1435(3) 0.51108(16) 0.3834(2)
+N4C N 0.2263(3) 0.57825(16) 0.4793(2)
+C1C C 0.3104(3) 0.51765(19) 0.5795(3)
+N5C N 0.4106(4) 0.55892(17) 0.6950(3)
+H1C H 0.397(5) 0.618(3) 0.712(4)
+C2C C 0.5218(3) 0.50631(18) 0.7951(3)
+N6C N 0.5345(3) 0.40401(15) 0.8103(2)
+N7C N 0.6631(3) 0.39044(17) 0.9231(2)
+N8C N 0.7192(3) 0.48050(17) 0.9703(2)
+N9C N 0.6337(3) 0.55682(16) 0.8921(2)
+O2C O 0.1246(2) 0.39659(13) 0.8086(2)
+H3C H 0.040(3) 0.424(2) 0.753(3)
+H4C H 0.167(4) 0.441(2) 0.869(3)
+H8C H 0.013(4) 0.3009(19) -0.073(3)
+H12C H 0.082(5) 0.3052(18) 0.298(4)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_distance
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+La1 N1 2.696 1_555 1_555
+N1 N2 1.359 1_555 1_555
+N2 N3 1.297 1_555 1_555
+N3 N4 1.356 1_555 1_555
+N4 C1 1.335 1_555 1_555
+C1 N1 1.340 1_555 1_555
+N5 C1 1.366 1_555 1_555
+H1 N5 0.793 1_555 1_555
+C2 N5 1.368 1_555 1_555
+N6 La1 2.652 1_555 1_555
+N7 N6 1.364 1_555 1_555
+N8 N7 1.298 1_555 1_555
+N9 C2 1.339 1_555 1_555
+O1 La1 2.512 1_555 1_555
+H2 O1 0.840 1_555 1_555
+O2 La1 2.682 1_555 1_555
+H3 O2 0.852 1_555 1_555
+H4 O2 0.849 1_555 1_555
+O3 La1 2.527 1_555 1_555
+H5 O3 0.847 1_555 1_555
+O4 La1 2.524 1_555 1_555
+H6 O4 0.845 1_555 1_555
+N10 H7 0.898 1_555 1_555
+H8 N10 0.897 1_555 1_555
+H9 N10 0.894 1_555 1_555
+O5 H10 0.853 1_555 1_555
+H11 O5 0.863 1_555 1_555
+O6 H12 0.849 1_555 1_555
+H2C O1 0.840 1_555 1_555
+H5C O3 0.847 1_555 1_555
+H6C O4 0.845 1_555 1_555
+N1C La1 2.696 1_555 1_555
+N2C N1C 1.359 1_555 1_555
+N3C N2C 1.297 1_555 1_555
+N4C N3C 1.356 1_555 1_555
+C1C N1C 1.340 1_555 1_555
+N5C C1C 1.366 1_555 1_555
+H1C N5C 0.793 1_555 1_555
+C2C N5C 1.368 1_555 1_555
+N6C La1 2.652 1_555 1_555
+N7C N6C 1.364 1_555 1_555
+N8C N7C 1.298 1_555 1_555
+N9C C2C 1.339 1_555 1_555
+O2C La1 2.682 1_555 1_555
+H3C O2C 0.852 1_555 1_555
+H4C O2C 0.849 1_555 1_555
+H8C N10 0.897 1_555 1_555
+H12C O6 0.849 1_555 1_555
+C2 N6 1.331 1_555 1_555
+N8 N9 1.349 1_555 1_555
+N4C C1C 1.335 1_555 1_555
+C2C N6C 1.331 1_555 1_555
+N8C N9C 1.349 1_555 1_555
+#END

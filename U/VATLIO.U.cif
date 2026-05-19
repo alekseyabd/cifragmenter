@@ -1,0 +1,220 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_VATLIO
+_audit_creation_date 2017-05-02
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD VATLIO
+_database_code_depnum_ccdc_archive 'CCDC 1495231'
+_chemical_formula_sum 'C37 H51 B2 N13 U1'
+_chemical_formula_moiety
+;
+C37 H51 B2 N13 U1
+;
+_journal_coden_Cambridge 9
+_journal_volume 56
+_journal_year 2017
+_journal_page_first 1956
+_journal_name_full 'Inorg.Chem. '
+loop_
+_publ_author_name
+"C.J.Tatebe"
+"M.Zeller"
+"S.C.Bart"
+_chemical_name_systematic
+;
+bis(hydrogen tris(3,5-dimethylpyrazolyl)borate)-(benzylimino)-uranium(iv)
+;
+_cell_volume   1985.715
+_exptl_crystal_colour 'red'
+_exptl_crystal_density_diffrn 1.568
+_exptl_special_details
+;
+Oxygen-sensitive
+
+;
+_exptl_crystal_description 'rod'
+_exptl_crystal_preparation 'diethyl ether'
+_diffrn_ambient_temperature 100
+_refine_special_details
+;
+C30,C31,C32,C33,C34,C35,C36,C37,N14 and 
+C30B,C31B,C32B,C33B,C34B,C35B,C36B,C37B,N14B disordered over two sites with 
+occupancies 0.925:0.075.
+The benzyl imide ligand is disordered by a ca. 180 degree rotation.  The 
+disorder extends to one methyl group of a neighboring molecule.  The two 
+benzyl imide moieties were restrained to have similar geometries,  and Uij 
+components of ADPs were restrained to be similar for atoms closer  than 1.7 
+Angstrom. The disordered methyl C atoms were constrained to have  identical 
+ADPs, and distances to neighboring atoms were restrained to  be similar. 
+Subject to these conditions the occupancy ratio refined to  0.925(2) to 
+0.075(2).
+;
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.0289
+_refine_ls_wR_factor_gt 0.0289
+_symmetry_cell_setting triclinic
+_symmetry_space_group_name_H-M 'P -1'
+_symmetry_Int_Tables_number 2
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a 11.3457(1)
+_cell_length_b 12.6735(2)
+_cell_length_c 14.5112(2)
+_cell_angle_alpha 87.0435(8)
+_cell_angle_beta 80.2740(8)
+_cell_angle_gamma 74.9231(10)
+_cell_formula_units_Z 2
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+H 0.23
+B 0.83
+N 0.68
+U 1.96
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+U1 U 0.12122(2) 0.18763(2) 0.75429(2)
+N1 N 0.18237(19) 0.06693(17) 0.53736(14)
+N2 N 0.15960(19) 0.17167(17) 0.57058(14)
+N3 N 0.16273(19) -0.07256(16) 0.66798(14)
+N4 N 0.09473(19) -0.00259(17) 0.73837(14)
+N5 N 0.36231(18) -0.01321(16) 0.62336(13)
+N6 N 0.35110(18) 0.06836(16) 0.68676(13)
+N7 N 0.25144(18) 0.15441(17) 0.96702(14)
+N8 N 0.24024(18) 0.08875(16) 0.89716(14)
+N9 N 0.05692(19) 0.30746(17) 0.97719(14)
+N10 N -0.00125(19) 0.26487(18) 0.91752(14)
+N11 N 0.25817(19) 0.33503(17) 0.88226(14)
+N12 N 0.2305(2) 0.33086(17) 0.79399(14)
+C1 C 0.1504(2) -0.0299(2) 0.40089(18)
+H1 H 0.11930 -0.00870 0.34180
+H2 H 0.09910 -0.07270 0.43880
+H3 H 0.23610 -0.07410 0.38790
+C2 C 0.1452(2) 0.0702(2) 0.45287(16)
+C3 C 0.1008(2) 0.1783(2) 0.42996(17)
+H4 H 0.06990 0.20620 0.37430
+C4 C 0.1102(2) 0.2386(2) 0.50467(17)
+C5 C 0.0730(3) 0.3604(2) 0.5134(2)
+H5 H 0.14120 0.39040 0.48280
+H6 H 0.05340 0.38010 0.57960
+H7 H 0.00000 0.39040 0.48340
+C6 C 0.2064(3) -0.2701(2) 0.6243(2)
+H8 H 0.18580 -0.25390 0.56130
+H9 H 0.17760 -0.33370 0.65000
+H10 H 0.29630 -0.28590 0.62130
+C7 C 0.1448(2) -0.1734(2) 0.68585(19)
+C8 C 0.0624(2) -0.1683(2) 0.76813(18)
+H11 H 0.03160 -0.22640 0.79790
+C9 C 0.0336(2) -0.0615(2) 0.79879(17)
+C10 C -0.0484(3) -0.0116(3) 0.88523(19)
+H12 H -0.01740 0.04680 0.90630
+H13 H -0.04920 -0.06760 0.93430
+H14 H -0.13260 0.01880 0.87200
+C11 C 0.5262(2) -0.1656(2) 0.53769(17)
+H15 H 0.50930 -0.13900 0.47540
+H16 H 0.48340 -0.22270 0.55800
+H17 H 0.61550 -0.19570 0.53530
+C12 C 0.4813(2) -0.0731(2) 0.60530(16)
+C13 C 0.5488(2) -0.0307(2) 0.65705(17)
+H18 H 0.63480 -0.05610 0.65900
+C14 C 0.4654(2) 0.0572(2) 0.70621(16)
+C15 C 0.4956(2) 0.1326(2) 0.76989(18)
+H19 H 0.58340 0.10800 0.77570
+H20 H 0.44500 0.13220 0.83170
+H21 H 0.47810 0.20690 0.74380
+C16 C 0.3425(3) 0.1371(2) 1.11538(18)
+H22 H 0.37980 0.19850 1.09870
+H23 H 0.39920 0.07950 1.14590
+H24 H 0.26440 0.16220 1.15820
+C17 C 0.3182(2) 0.0927(2) 1.02864(16)
+C18 C 0.3524(2) -0.0136(2) 0.99868(17)
+H25 H 0.40040 -0.07500 1.02770
+C19 C 0.3027(2) -0.0133(2) 0.91715(16)
+C20 C 0.3149(2) -0.1111(2) 0.85913(17)
+H26 H 0.32490 -0.09060 0.79280
+H27 H 0.24040 -0.13790 0.87560
+H28 H 0.38720 -0.16870 0.87100
+C21 C 0.0040(3) 0.4240(2) 1.12097(18)
+H29 H 0.05030 0.47570 1.09210
+H30 H 0.05460 0.37150 1.15970
+H31 H -0.07220 0.46380 1.16010
+C22 C -0.0278(2) 0.3644(2) 1.04643(17)
+C23 C -0.1423(2) 0.3567(2) 1.03233(18)
+H32 H -0.21960 0.38720 1.07020
+C24 C -0.1225(2) 0.2954(2) 0.95174(18)
+C25 C -0.2191(2) 0.2643(2) 0.9082(2)
+H33 H -0.28050 0.33040 0.89360
+H34 H -0.26000 0.21830 0.95190
+H35 H -0.18010 0.22370 0.85060
+C26 C 0.3995(3) 0.4081(2) 0.9628(2)
+H36 H 0.45550 0.45570 0.94550
+H37 H 0.44570 0.33720 0.98410
+H38 H 0.33340 0.44200 1.01320
+C27 C 0.3443(2) 0.3921(2) 0.87967(18)
+C28 C 0.3711(3) 0.4277(2) 0.78913(19)
+H39 H 0.42700 0.47100 0.76640
+C29 C 0.2995(3) 0.3872(2) 0.73758(18)
+C30 C 0.2971(9) 0.3970(8) 0.6352(3)
+H40 H 0.37310 0.41420 0.60310
+H41 H 0.22540 0.45550 0.62320
+H42 H 0.29100 0.32770 0.61170
+N13 N -0.0401(2) 0.2578(2) 0.71634(16)
+C31 C -0.1471(3) 0.2887(2) 0.6707(2)
+H43 H -0.20330 0.24230 0.69600
+H44 H -0.12010 0.27200 0.60330
+C32 C -0.2201(3) 0.4071(2) 0.6798(3)
+C33 C -0.1968(3) 0.4776(3) 0.7398(2)
+H45 H -0.13090 0.45280 0.77460
+C34 C -0.2692(3) 0.5847(3) 0.7498(2)
+H46 H -0.25260 0.63190 0.79200
+C35 C -0.3645(3) 0.6230(3) 0.6994(2)
+H47 H -0.41370 0.69610 0.70690
+C36 C -0.3873(5) 0.5549(3) 0.6388(4)
+H48 H -0.45200 0.58120 0.60300
+C37 C -0.3165(3) 0.4471(3) 0.6287(2)
+H49 H -0.33400 0.40030 0.58660
+B1 B 0.2509(3) -0.0347(2) 0.58699(19)
+H50 H 0.28270 -0.09510 0.54040
+B2 B 0.1979(3) 0.2792(2) 0.96880(19)
+H51 H 0.21800 0.30730 1.02580
+C38? C 0.284(13) 0.410(13) 0.638(3)
+H52? H 0.32240 0.46820 0.61340
+H53? H 0.19530 0.43210 0.63370
+H54? H 0.32290 0.34330 0.60120
+N14? N -0.005(2) 0.321(2) 0.7241(19)
+C39? C -0.090(2) 0.428(2) 0.729(2)
+H55? H -0.04580 0.48150 0.69980
+H56? H -0.11950 0.44750 0.79570
+C40? C -0.202(3) 0.436(2) 0.682(4)
+C41? C -0.222(3) 0.345(2) 0.643(3)
+H57? H -0.16200 0.27750 0.64730
+C42? C -0.322(3) 0.344(2) 0.600(3)
+H58? H -0.33370 0.27750 0.57920
+C43? C -0.404(3) 0.442(2) 0.589(3)
+H59? H -0.47090 0.44630 0.55660
+C44? C -0.388(6) 0.534(3) 0.624(6)
+H60? H -0.44370 0.60200 0.61350
+C45? C -0.293(3) 0.533(2) 0.674(3)
+H61? H -0.28990 0.59790 0.70280
+#END

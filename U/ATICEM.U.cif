@@ -1,0 +1,144 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_ATICEM
+_audit_creation_date 2011-08-22
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD ATICEM
+_database_code_depnum_ccdc_archive 'CCDC 793383'
+_chemical_formula_sum 'C23 H37 Cl1 Si1 U1'
+_chemical_formula_moiety
+;
+C23 H37 Cl1 Si1 U1
+;
+_journal_coden_Cambridge 579
+_journal_volume 29
+_journal_year 2010
+_journal_page_first 4159
+_journal_name_full 'Organometallics '
+loop_
+_publ_author_name
+"E.Montalvo"
+"K.A.Miller"
+"J.W.Ziller"
+"W.J.Evans"
+_chemical_name_systematic
+;
+chloro-(\h^5^-pentamethylcyclopentadienyl)-(\h^5^-(tetramethylcyclopentadienyl
+)methyl(dimethyl)silylmethyl)-uranium
+;
+_cell_volume   2384.247
+_exptl_crystal_colour 'red'
+_exptl_crystal_density_diffrn 1.714
+_exptl_crystal_description 'plate'
+_diffrn_ambient_temperature 153
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.0203
+_refine_ls_wR_factor_gt 0.0203
+_symmetry_cell_setting monoclinic
+_symmetry_space_group_name_H-M 'P 21/c'
+_symmetry_Int_Tables_number 14
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,1/2-z
+3 -x,-y,-z
+4 x,-1/2-y,-1/2+z
+_cell_length_a 9.7385(10)
+_cell_length_b 15.5793(16)
+_cell_length_c 16.2137(16)
+_cell_angle_alpha 90
+_cell_angle_beta 104.249(2)
+_cell_angle_gamma 90
+_cell_formula_units_Z 4
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+H 0.23
+Cl 0.99
+Si 1.20
+U 1.96
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+U1 U 0.251366(10) 0.260843(6) 0.100099(6)
+Cl1 Cl 0.24378(8) 0.17875(6) 0.23844(5)
+Si1 Si -0.07547(8) 0.14810(5) 0.00046(6)
+C1 C 0.4506(3) 0.20633(18) 0.01827(18)
+C2 C 0.4760(3) 0.29531(18) 0.03146(18)
+C3 C 0.5274(3) 0.30958(18) 0.11997(19)
+C4 C 0.5334(3) 0.22917(19) 0.16179(19)
+C5 C 0.4851(3) 0.16528(18) 0.09869(19)
+C6 C 0.4107(4) 0.1631(2) -0.0669(2)
+C7 C 0.4709(3) 0.3598(2) -0.0384(2)
+C8 C 0.5756(3) 0.3940(2) 0.1626(2)
+H1 H 0.67940 0.39680 0.17700
+H2 H 0.54230 0.39910 0.21470
+H3 H 0.53670 0.44120 0.12400
+C9 C 0.5963(4) 0.2125(3) 0.2548(2)
+C10 C 0.4807(4) 0.0707(2) 0.1153(2)
+C11 C 0.0621(3) 0.37144(18) 0.00265(19)
+C12 C 0.1550(3) 0.42296(18) 0.0649(2)
+C13 C 0.1301(3) 0.4029(2) 0.1448(2)
+C14 C 0.0219(3) 0.3414(2) 0.1329(2)
+C15 C -0.0222(3) 0.32220(18) 0.04478(19)
+C16 C 0.0483(4) 0.3749(2) -0.0912(2)
+H4 H -0.03850 0.34510 -0.12080
+H5 H 0.13040 0.34690 -0.10440
+H6 H 0.04390 0.43490 -0.10980
+C17 C 0.2453(4) 0.4946(2) 0.0464(3)
+C18 C 0.2008(4) 0.4447(3) 0.2290(2)
+H7 H 0.14460 0.49430 0.23850
+H8 H 0.29610 0.46380 0.22770
+H9 H 0.20720 0.40320 0.27520
+C19 C -0.0488(4) 0.3101(3) 0.2010(2)
+H10 H 0.02290 0.28600 0.24860
+H11 H -0.11880 0.26590 0.17710
+H12 H -0.09620 0.35840 0.22130
+C20 C -0.1409(3) 0.2623(2) 0.0022(3)
+C21 C 0.1150(3) 0.15752(19) 0.0022(2)
+C22 C -0.1845(4) 0.0949(2) -0.0979(2)
+C23 C -0.1049(4) 0.0888(3) 0.0952(3)
+H13 H 0.358(5) 0.114(3) -0.070(3)
+H14 H 0.349(4) 0.201(3) -0.109(3)
+H15 H 0.489(4) 0.151(2) -0.087(2)
+H16 H 0.376(4) 0.353(3) -0.086(3)
+H17 H 0.546(4) 0.347(2) -0.063(2)
+H18 H 0.484(4) 0.419(2) -0.012(2)
+H19 H 0.560(3) 0.158(2) 0.273(2)
+H20 H 0.579(5) 0.255(3) 0.284(3)
+H21 H 0.694(5) 0.204(3) 0.267(3)
+H22 H 0.569(5) 0.047(3) 0.122(2)
+H23 H 0.429(5) 0.040(3) 0.068(3)
+H24 H 0.437(5) 0.057(3) 0.157(3)
+H25 H 0.192(5) 0.537(3) 0.035(3)
+H26 H 0.278(5) 0.482(3) -0.004(3)
+H27 H 0.323(5) 0.507(3) 0.099(3)
+H28 H -0.180(4) 0.283(3) -0.057(3)
+H29 H -0.214(5) 0.263(3) 0.032(3)
+H30 H 0.131(3) 0.172(2) -0.051(2)
+H31 H 0.157(4) 0.109(2) 0.006(2)
+H32 H -0.155(4) 0.031(3) -0.100(2)
+H33 H -0.289(4) 0.094(3) -0.102(2)
+H34 H -0.178(5) 0.124(3) -0.147(3)
+H35 H -0.057(4) 0.114(3) 0.145(3)
+H36 H -0.088(4) 0.025(3) 0.093(3)
+H37 H -0.202(5) 0.092(3) 0.097(3)
+#END

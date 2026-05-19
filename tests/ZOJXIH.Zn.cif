@@ -1,0 +1,204 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_ZOJXIH
+_audit_creation_date 2014-06-17
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD ZOJXIH
+_database_code_depnum_ccdc_archive 'CCDC 916948'
+_chemical_formula_sum 'C8 H11 Cl2 N5 S1 Zn1'
+_chemical_formula_moiety
+;
+C8 H11 Cl2 N5 S1 Zn1
+;
+_journal_coden_Cambridge 525
+_journal_volume 136
+_journal_year 2014
+_journal_page_first 13
+_journal_name_full 'J.Inorg.Biochem. '
+loop_
+_publ_author_name
+"Jia Shao"
+"Zhong-Ying Ma"
+"Ang Li"
+"Ya-Hong Liu"
+"Cheng-Zhi Xie"
+"Zhao-Yan Qiang"
+"Jing-Yuan Xu"
+_chemical_name_systematic
+;
+(2-(Amino(pyridin-2-yl)methylene)-N-methylhydrazinecarbothioamide)-dichloro-zi
+nc(ii)
+;
+_cell_volume    636.329
+_exptl_crystal_colour 'colorless'
+_exptl_crystal_density_diffrn 1.803
+_exptl_crystal_description 'Prism'
+_diffrn_ambient_temperature 293
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.0999
+_refine_ls_wR_factor_gt 0.0999
+_symmetry_cell_setting triclinic
+_symmetry_space_group_name_H-M 'P 1'
+_symmetry_Int_Tables_number 1
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+_cell_length_a 8.424(11)
+_cell_length_b 8.758(12)
+_cell_length_c 9.023(12)
+_cell_angle_alpha 96.015(19)
+_cell_angle_beta 94.11(2)
+_cell_angle_gamma 104.92(2)
+_cell_formula_units_Z 2
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+H 0.23
+Cl 0.99
+N 0.68
+S 1.02
+Zn 1.22
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Zn1 Zn 0.4139(2) 0.3566(2) 0.5837(2)
+S1 S 0.2984(6) 0.5248(6) 0.7627(5)
+Cl1 Cl 0.6826(6) 0.5175(6) 0.5949(5)
+Cl2 Cl 0.2589(6) 0.3823(6) 0.3753(5)
+N1 N 0.238(2) 0.450(2) 1.0358(19)
+H1 H 0.23200 0.38620 1.10290
+N2 N 0.379(2) 0.211(2) 0.7565(17)
+N3 N 0.443(2) -0.001(2) 0.8661(16)
+H2 H 0.41400 0.02670 0.95240
+H3 H 0.47950 -0.08330 0.85180
+C1 C 0.286(3) 0.407(3) 0.9026(19)
+N4 N 0.472(2) 0.134(2) 0.5015(16)
+N5 N 0.330(2) 0.268(2) 0.8972(18)
+H4 H 0.32930 0.21730 0.97370
+C2 C 0.192(4) 0.603(3) 1.073(3)
+H5 H 0.16370 0.61100 1.17380
+H6 H 0.09990 0.60530 1.00530
+H7 H 0.28470 0.69090 1.06290
+C3 C 0.551(3) -0.046(3) 0.321(2)
+H8 H 0.57700 -0.06960 0.22430
+C4 C 0.561(3) -0.150(3) 0.429(3)
+H9 H 0.59210 -0.24330 0.40440
+C5 C 0.430(2) 0.086(2) 0.754(2)
+C6 C 0.477(2) 0.031(3) 0.602(2)
+C7 C 0.523(3) -0.108(2) 0.575(2)
+H10 H 0.52980 -0.17250 0.64970
+C8 C 0.501(3) 0.095(3) 0.359(2)
+H11 H 0.48840 0.15970 0.28620
+Zn2 Zn 0.9140(2) 0.0228(2) 0.9326(2)
+S2 S 0.8382(7) 0.2212(6) 1.1083(5)
+Cl3 Cl 1.1443(6) 0.0037(6) 1.0851(5)
+Cl4 Cl 0.7009(6) -0.1982(6) 0.9427(5)
+N6 N 0.735(3) 0.465(2) 1.023(2)
+H12 H 0.71900 0.52210 0.95410
+N7 N 0.877(2) 0.186(2) 0.7870(17)
+N8 N 0.819(3) 0.314(2) 0.838(2)
+H13 H 0.79930 0.37690 0.77620
+N9 N 1.001(2) -0.0571(19) 0.7216(17)
+N10 N 0.912(2) 0.272(2) 0.5436(19)
+H14 H 0.87100 0.35180 0.56260
+H15 H 0.94540 0.25400 0.45750
+C9 C 0.794(2) 0.342(3) 0.986(2)
+C10 C 0.981(2) 0.033(2) 0.611(2)
+C11 C 1.092(3) -0.238(3) 0.555(2)
+H16 H 1.12910 -0.32890 0.53990
+C12 C 1.052(2) -0.185(2) 0.697(2)
+H17 H 1.06180 -0.24310 0.77530
+C13 C 1.020(2) -0.013(2) 0.463(2)
+H18 H 1.00810 0.04700 0.38660
+C14 C 0.923(3) 0.175(3) 0.650(2)
+C15 C 0.697(3) 0.510(3) 1.173(2)
+H19 H 0.65000 0.59870 1.17330
+H20 H 0.79650 0.53910 1.24080
+H21 H 0.61960 0.42140 1.20490
+C16 C 1.074(2) -0.147(3) 0.437(2)
+H22 H 1.09950 -0.17800 0.34150
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_distance
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Zn1 S1 2.488 1_555 1_555
+S1 C1 1.704 1_555 1_555
+Cl1 Zn1 2.327 1_555 1_555
+Cl2 Zn1 2.276 1_555 1_555
+N1 H1 0.861 1_555 1_555
+N2 Zn1 2.105 1_555 1_555
+N3 H2 0.862 1_555 1_555
+H3 N3 0.855 1_555 1_555
+C1 N1 1.343 1_555 1_555
+N4 Zn1 2.198 1_555 1_555
+N5 N2 1.442 1_555 1_555
+H4 N5 0.859 1_555 1_555
+C2 N1 1.500 1_555 1_555
+H5 C2 0.957 1_555 1_555
+H6 C2 0.958 1_555 1_555
+H7 C2 0.962 1_555 1_555
+C3 H8 0.930 1_555 1_555
+C4 C3 1.414 1_555 1_555
+H9 C4 0.931 1_555 1_555
+C5 N2 1.274 1_555 1_555
+C6 N4 1.350 1_555 1_555
+C7 C4 1.412 1_555 1_555
+H10 C7 0.931 1_555 1_555
+C8 N4 1.351 1_555 1_555
+H11 C8 0.929 1_555 1_555
+Zn2 S2 2.466 1_555 1_555
+S2 C9 1.692 1_555 1_555
+Cl3 Zn2 2.349 1_555 1_555
+Cl4 Zn2 2.291 1_555 1_555
+N6 H12 0.862 1_555 1_555
+N7 Zn2 2.105 1_555 1_555
+N8 N7 1.383 1_555 1_555
+H13 N8 0.860 1_555 1_555
+N9 Zn2 2.199 1_555 1_555
+N10 H14 0.863 1_555 1_555
+H15 N10 0.858 1_555 1_555
+C9 N6 1.320 1_555 1_555
+C10 N9 1.362 1_555 1_555
+C11 H16 0.928 1_555 1_555
+C12 N9 1.303 1_555 1_555
+H17 C12 0.924 1_555 1_555
+C13 C10 1.439 1_555 1_555
+H18 C13 0.924 1_555 1_555
+C14 N7 1.323 1_555 1_555
+C15 N6 1.451 1_555 1_555
+H19 C15 0.958 1_555 1_555
+H20 C15 0.962 1_555 1_555
+H21 C15 0.961 1_555 1_555
+C16 C11 1.417 1_555 1_555
+H22 C16 0.933 1_555 1_555
+N3 C5 1.343 1_555 1_555
+C1 N5 1.358 1_555 1_555
+C3 C8 1.421 1_555 1_555
+C5 C6 1.519 1_555 1_555
+C6 C7 1.373 1_555 1_555
+N8 C9 1.373 1_555 1_555
+N10 C14 1.360 1_555 1_555
+C10 C14 1.468 1_555 1_555
+C11 C12 1.410 1_555 1_555
+C13 C16 1.368 1_555 1_555
+#END

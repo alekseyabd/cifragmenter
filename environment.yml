@@ -1,0 +1,18 @@
+name: cifragmenter
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy>=1.26
+  - scipy>=1.11
+  - pandas>=2.0
+  - matplotlib>=3.7
+  - openbabel=3.1.1
+  - pymatgen>=2024.0
+  - rdkit>=2023.09
+  - networkx>=3.0
+  - typer>=0.12
+  - rich>=13.0
+  - pip
+  - pip:
+    - -e .

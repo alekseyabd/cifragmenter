@@ -1,0 +1,98 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_VENRAH
+_audit_creation_date 1991-01-24
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD VENRAH
+_chemical_formula_sum 'C7 H23 B3 U1'
+_chemical_formula_moiety
+;
+C7 H23 B3 U1
+;
+_journal_coden_Cambridge 36
+_journal_volume 371
+_journal_year 1989
+_journal_page_first 163
+_journal_name_full 'J.Organomet.Chem. '
+loop_
+_publ_author_name
+"D.Baudry"
+"E.Bulot"
+"P.Charpin"
+"M.Ephritikhine"
+"M.Lance"
+"M.Nierlich"
+"J.Vigner"
+_chemical_name_systematic
+;
+(\h^5^-2,4-Dimethylpentadienyl)-tris(borohydride)-uranium
+;
+_cell_volume    655.487
+_exptl_crystal_colour 'green'
+_exptl_crystal_density_diffrn 1.99
+_exptl_special_details
+;
+Dx given as 1.99, we calculate 1.91
+
+;
+_diffrn_ambient_temperature ?
+_diffrn_special_details
+;
+The study was carried out at room temperature,in the range 283-303K
+
+;
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.036
+_refine_ls_wR_factor_gt 0.036
+_symmetry_cell_setting triclinic
+_symmetry_space_group_name_H-M 'P -1'
+_symmetry_Int_Tables_number 2
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a 7.443(3)
+_cell_length_b 8.035(4)
+_cell_length_c 11.676(4)
+_cell_angle_alpha 84.19(3)
+_cell_angle_beta 87.04(3)
+_cell_angle_gamma 70.69(4)
+_cell_formula_units_Z 2
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+B 0.83
+U 1.73
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+U1 U 0.0360(1) 0.3156(1) 0.26552(7)
+B1 B 0.205(4) 0.100(4) 0.427(2)
+B2 B 0.226(4) 0.210(4) 0.087(2)
+B3 B 0.108(4) 0.599(4) 0.285(2)
+C1 C -0.206(3) 0.123(3) 0.232(2)
+C2 C -0.265(3) 0.272(3) 0.156(2)
+C3 C -0.312(3) 0.449(3) 0.187(2)
+C4 C -0.344(3) 0.526(3) 0.297(2)
+C5 C -0.297(3) 0.426(3) 0.396(2)
+C6 C -0.412(4) 0.715(4) 0.299(2)
+C7 C -0.259(3) 0.258(3) 0.027(2)
+#END

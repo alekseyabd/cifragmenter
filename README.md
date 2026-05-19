@@ -1,45 +1,48 @@
-# Cifragmenter
-Инструмент для поиска молекул и лигандов в cif фалах
+# CIFragmenter
+A tool for searching molecules and ligands in CIF files
+CIFragmenter is an algorithm for automated fragmentation of CIF files while preserving the geometry of organic molecules and coordination ligands in mol format.
 
-CIFragmenter — алгоритм для автоматизированной фрагментации CIF-файлов с сохранением геометрии органических молекул и координационных лигандов в формате mol. 
+## Environment Activation for macOS/Linux
+1. In the terminal, navigate to the project folder
+2. Create environment from YAML file
+conda env create -f environment.yml
+3. Activation
+conda activate cifragmenter
 
-## Установка
-1. Установите python3.12
-2. Скачайте папку проекта
-3. В терминале перейдите в папку проекта
-4. Запустите установку
+## Environment Activation for Windows
+1. Via cmd.exe, navigate to the project folder
+2. Initialize Conda for cmd (execute once)
+conda init cmd.exe
+⚠️ Completely close and reopen cmd
+3. Create environment
+conda env create -f environment.yml
+4. Activation
+conda activate cifragmenter
 
-```python
-./cifragmenter setup
-```
+## Usage
+Add a folder containing CIF files to the project directory
+Run fragmentation with the command
+cifragmenter <input_dir> --fragment-type <coord/mols>
+- <input_dir> - name of the folder with CIF files
+- <coord/mols> - fragmentation mode: search for "unique molecules" (mols) or "ligands with breaking coordination bonds" (coord)
 
-## Использование
-1. В папку проекта добавьте папку, содержащую cif файлы
-2. Запустите фрагментацию командой
+### "Unique Molecules" Search Mode
+In this mode, all unique molecules comprising the crystal structures will be found and saved in the done folder in mol and sdf formats.
 
-```python
-./cifragmenter run <input_dir> --fragment-type <coord/mols>
-```
-- <input_dir> - имя папки с cif файлами 
-- <coord/mols> - режим фрагментации: поиск «уникальных молекул» (mols) или «лигандов с разрывом координационных связей» (coord)
+### "Ligands with Breaking Coordination Bonds" Search Mode
+In this mode, all ligands coordinated by metal atoms will be found. Information about the nature and volume of the Voronoi-Dirichlet polyhedra of the metal atoms to which donor atoms were bonded, as well as bond lengths and solid angle values, will be saved in the properties of mol and sdf files.
 
-### Режим поиска «уникальных молекул»
-В этом режиме будут найдены все уникальные молекулы, входящие в кристаллические структуры, и сохранены в папке done в формате mol и sdf.
+## Additional Fragmentation Settings
+--ccdc-chemical-name: label of the CIF file line containing the substance name (default: _chemical_name_systematic)
+--db-code-pattern: label of the CIF file line containing the structure Ref-code in the database (default: _database_code_depnum_ccdc_archive)
+--min-occ: threshold value for atomic position occupancy. Positions containing elements with occupancy below this threshold are excluded from further analysis, as they likely correspond to partially occupied positions (default: 0.5)
+--property: label of the CIF file line containing information about a certain property of the substance (default: melting_point)
+--timeout: maximum time in seconds spent on fragmenting one CIF file. Files whose processing time exceeds this value will be skipped and moved to the timeout folder
 
-### Режим поиска  «лигандов с разрывом координационных связей»
-В этом режиме будут найдены все лиганды, координированные атомами металлов. Информация о природе и объеме полиэдра Вороного-Дирихле металлических атомов, с которыми были связаны донорные атомы, а также о длине и значениях телесных углов связей будет сохранена в свойствах файло mol и sdf.
-
-### Дополнительные настройки фрагментации
-- --ccdc-chemical-name: метка строки cif файла, содержащей название вещества (по умолчанию _chemical_name_systematic)
-- --db-code-pattern: метка строки cif файла, содержащей Ref-код структуры в базе данных (по умолчанию _database_code_depnum_ccdc_archive)
-- --min-occ: пороговое значение степени заселенности атомных позиций. Позиции, содержащие элементы с заселенностью ниже этого порога, исключаются из дальнейшего анализа, так как, вероятно, соответствуют частично занятым позициям (по умолчанию 0,5)
-- --property: метка строки cif файла, содержащей информацию о каком-либо свойстве вещества (по умолчанию meelting_point)
-- --timeout: максимальное время в секундах, затрачиваемое на фрагментацию одного cif файла. Файлы, время обработки которых превышает эту величину будут пропущены и перемещены в папку timeout
-
-## Сохранение результата фрагментации
-В папке с cif файлами будут созданы:
-- папка "done": в нее будут перемещены успешно обработанные файлы
-- папка "error": в нее будут перемещены файлы, обработка которых не удалась
-- папка "timeout": в нее будут перемещены файлы, на обработку которых ушло времени больше, чем указано в --timeout
-- папка "mols": в ней будут сохранена геометрия найденных молекул или лигандов в формате mol
-- файл "SDF.sdf": набор молекул и свойств
+## Saving Fragmentation Results
+The following will be created in the folder with CIF files:
+- done folder: successfully processed files will be moved here
+- error folder: files that failed to process will be moved here
+- timeout folder: files that took longer to process than specified in --timeout will be moved here
+- mols folder: geometry of found molecules or ligands will be saved here in mol format
+- SDF.sdf file: a set of molecules and properties

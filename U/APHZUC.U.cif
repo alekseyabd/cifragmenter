@@ -1,0 +1,191 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_APHZUC
+_audit_creation_date 1975-10-09
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD APHZUC
+_chemical_formula_sum 'C44 H47 Cl4 N11 O2 U1'
+_chemical_formula_moiety
+;
+2(C21 H22 N5 1+),Cl4 O2 U1 2-,C2 H3 N1
+;
+_journal_coden_Cambridge 195
+_journal_volume 5
+_journal_year 1975
+_journal_page_first 1
+_journal_name_full 'J.Cryst.Mol.Struct. '
+loop_
+_publ_author_name
+"R.Graziani"
+"G.Bombieri"
+"E.Forsellini"
+"G.Paolucci"
+_chemical_name_systematic
+;
+bis(2,6-Diacetylpyridinium-bis(phenylhydrazone)) uranyl tetrachloride 
+acetonitrile solvate
+;
+_cell_volume   2363.052
+_exptl_crystal_density_diffrn 1.6
+_exptl_special_details
+;
+Z-COORD OF H24(HC(24)) GIVEN AS .257 IN TAB 3 SHOULD BE NEGATIVE
+
+;
+_diffrn_ambient_temperature ?
+_diffrn_special_details
+;
+The study was carried out at room temperature,in the range 283-303K
+
+;
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.074
+_refine_ls_wR_factor_gt 0.074
+_symmetry_cell_setting triclinic
+_symmetry_space_group_name_H-M 'P -1'
+_symmetry_Int_Tables_number 2
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a 12.77(1)
+_cell_length_b 23.12(2)
+_cell_length_c 8.11(1)
+_cell_angle_alpha 94.33(3)
+_cell_angle_beta 89.43(3)
+_cell_angle_gamma 98.22(3)
+_cell_formula_units_Z 2
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+H 0.23
+Cl 0.99
+N 0.68
+O 0.68
+U 1.50
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Cl1 Cl 0.08700 0.28670 0.08560
+Cl2 Cl -0.04520 0.15630 0.59300
+Cl3 Cl -0.18040 0.21880 0.24680
+Cl4 Cl 0.22830 0.23040 0.42810
+O1 O 0.03170 0.15690 0.21150
+O2 O 0.01000 0.28700 0.46910
+U1 U 0.02280 0.22170 0.34200
+C1 C 0.37560 0.38720 0.04870
+C2 C 0.13620 0.56090 0.43630
+C3 C 0.16310 0.61500 0.52680
+C4 C 0.26350 0.63870 0.56480
+C5 C 0.34920 0.60940 0.49810
+C6 C 0.46250 0.63010 0.52170
+C7 C 0.49390 0.68750 0.62890
+C8 C 0.70410 0.58780 0.36610
+C9 C 0.80370 0.61900 0.34840
+C10 C 0.88110 0.59220 0.25840
+C11 C 0.85770 0.53230 0.19100
+C12 C 0.47460 0.42210 0.05420
+C13 C 0.75650 0.50310 0.21960
+C14 C 0.67830 0.52990 0.30200
+C15 C 0.56040 0.39930 -0.02280
+C16 C 0.54940 0.34470 -0.11020
+C17 C 0.44830 0.31140 -0.11420
+C18 C 0.36180 0.33180 -0.03760
+C19 C 0.20470 0.47450 0.27310
+C20 C 0.09610 0.43890 0.25630
+C21 C 0.21990 0.53140 0.37260
+H1 H 0.20800 0.37700 0.11600
+H2 H 0.05400 0.54200 0.41600
+H3 H 0.10000 0.63900 0.56800
+H4 H 0.28000 0.67900 0.64300
+H5 H 0.57900 0.69700 0.63500
+H6 H 0.46200 0.68300 0.75200
+H7 H 0.46200 0.72300 0.57500
+H8 H 0.82200 0.66300 0.40300
+H9 H 0.95800 0.61700 0.24000
+H10 H 0.91600 0.51100 0.12100
+H11 H 0.48500 0.46600 0.11600
+H12 H 0.73800 0.45700 0.17600
+H13 H 0.60000 0.50600 0.31600
+H14 H 0.63800 0.42500 -0.01400
+H15 H 0.61600 0.32800 -0.17200
+H16 H 0.66000 0.65700 0.53600
+H17 H 0.43800 0.26900 -0.17900
+H18 H 0.28500 0.30500 -0.04400
+H19 H 0.03900 0.46300 0.31800
+H20 H 0.09600 0.39800 0.31200
+H21 H 0.07600 0.43000 0.12700
+N1 N 0.28370 0.40530 0.12590
+N2 N 0.29240 0.45850 0.21270
+N3 N 0.32060 0.55750 0.40400
+N4 N 0.52710 0.59790 0.44820
+N5 N 0.63200 0.61830 0.45850
+C22 C -0.28510 0.06180 -0.05440
+C23 C -0.32580 0.00890 -0.14800
+C24 C -0.25640 -0.03010 -0.19290
+C25 C -0.14650 -0.01750 -0.15760
+C26 C -0.10840 0.03660 -0.06560
+C27 C -0.17810 0.07610 -0.02180
+C28 C -0.51480 0.13580 0.00880
+C29 C -0.47100 0.19040 0.12500
+C30 C -0.62190 0.12800 -0.05050
+C31 C -0.69340 0.16770 -0.01510
+C32 C -0.79180 0.15760 -0.09210
+C33 C -0.82200 0.10880 -0.19950
+C34 C -0.74940 0.06670 -0.22750
+C35 C -0.77460 0.01100 -0.33260
+C36 C -0.88700 -0.00920 -0.39070
+C37 C -0.63340 -0.10100 -0.49170
+C38 C -0.65900 -0.15740 -0.57370
+C39 C -0.57770 -0.19120 -0.61980
+C40 C -0.47260 -0.17120 -0.58120
+C41 C -0.44790 -0.11610 -0.49650
+C42 C -0.52560 -0.08090 -0.44840
+H22 H -0.79600 -0.08800 -0.48100
+H23 H -0.40800 -0.00100 -0.18200
+H24 H -0.28700 -0.07200 -0.25700
+H25 H -0.09300 -0.04800 -0.19900
+H26 H -0.02600 0.04700 -0.03000
+H27 H -0.14900 0.11800 0.03900
+H28 H -0.53300 0.21700 0.15200
+H29 H -0.40600 0.21600 0.06500
+H30 H -0.44400 0.17600 0.23900
+H31 H -0.67300 0.20600 0.07100
+H32 H -0.84700 0.18900 -0.06700
+H33 H -0.89800 0.10200 -0.26100
+H34 H -0.96900 -0.00800 -0.41700
+H35 H -0.87200 -0.05400 -0.39700
+H36 H -0.83800 0.01400 -0.48000
+H37 H -0.74100 -0.17500 -0.60100
+H38 H -0.59800 -0.23300 -0.68600
+H39 H -0.41200 -0.19800 -0.61600
+H40 H -0.36600 -0.10000 -0.46700
+H41 H -0.50400 -0.03900 -0.37900
+H42 H -0.32100 0.14000 0.08000
+N6 N -0.71530 -0.07020 -0.44690
+N7 N -0.35260 0.10250 0.00000
+N8 N -0.45570 0.09630 -0.04330
+N9 N -0.65260 0.07940 -0.15450
+N10 N -0.69480 -0.01740 -0.35940
+C43 C 0.15440 -0.33800 0.08690
+C44 C 0.14630 -0.28060 0.16610
+N11 N 0.15210 -0.38490 0.03200
+#END

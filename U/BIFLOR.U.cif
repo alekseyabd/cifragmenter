@@ -1,0 +1,144 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_BIFLOR
+_audit_creation_date 1983-03-10
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD BIFLOR
+_chemical_formula_sum 'C35 H75 Cl8 N5 O5 U2'
+_chemical_formula_moiety
+;
+C28 H60 Cl3 N4 O4 U1 1+,C7 H15 Cl5 N1 O1 U1 1-
+;
+_journal_coden_Cambridge 186
+_journal_year 1982
+_journal_page_first 1361
+_journal_name_full 'J.Chem.Soc.,Dalton Trans. '
+loop_
+_publ_author_name
+"K.W.Bagnall"
+"R.L.Beddoes"
+"O.S.Mills"
+"L.Xing-Fu"
+_chemical_name_systematic
+;
+Trichloro-tetrakis(N,N-diethylpropionamide)-uranium(iv) 
+pentachloro-(N,N-diethylpropionamide)-uranium(iv)
+;
+_cell_volume   2754.451
+_exptl_crystal_colour 'green'
+_exptl_crystal_density_diffrn 1.86
+_exptl_special_details
+;
+Formula and formula weight given incorrectly in paper. dx reported as 1.86; 
+we calculate 1.69
+;
+_diffrn_ambient_temperature ?
+_diffrn_special_details
+;
+The study was carried out at room temperature,in the range 283-303K
+
+;
+_refine_special_details
+;
+Terminal ethyl groups are probably disordered.
+
+;
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.0478
+_refine_ls_wR_factor_gt 0.0478
+_symmetry_cell_setting monoclinic
+_symmetry_space_group_name_H-M 'P 21'
+_symmetry_Int_Tables_number 4
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,-z
+_cell_length_a 16.817(2)
+_cell_length_b 10.339(1)
+_cell_length_c 16.400(2)
+_cell_angle_alpha 90
+_cell_angle_beta 104.99(1)
+_cell_angle_gamma 90
+_cell_formula_units_Z 2
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+Cl 0.99
+N 0.68
+O 0.68
+U 1.58
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+U1 U 0.55140 0.26870 0.24790
+Cl1 Cl 0.55230 0.50230 0.29850
+Cl2 Cl 0.62850 0.32060 0.13490
+Cl3 Cl 0.68900 0.22190 0.35750
+Cl4 Cl 0.47180 0.19110 0.35580
+Cl5 Cl 0.41320 0.29340 0.13560
+O1 O 0.55650 0.05490 0.21280
+N1 N 0.55510 -0.12560 0.14130
+C1 C 0.54560 -0.07160 0.20670
+C2 C 0.57260 -0.05420 0.07200
+C3 C 0.66160 -0.04310 0.08270
+C4 C 0.54640 -0.26460 0.13130
+C5 C 0.45650 -0.30200 0.09990
+C6 C 0.52540 -0.13530 0.27830
+C7 C 0.60100 -0.14730 0.35690
+C8 C 1.10970 0.15750 1.00390
+C9 C 1.14590 0.27550 1.01540
+U2 U 0.95690 0.25000 0.75890
+Cl6 Cl 0.98990 0.17760 0.61680
+Cl7 Cl 0.91840 0.32820 0.89380
+Cl8 Cl 0.95400 -0.00310 0.80280
+O2 O 0.82160 0.18120 0.70530
+O3 O 1.08670 0.20140 0.83210
+O4 O 0.87700 0.41970 0.68550
+O5 O 1.03790 0.42380 0.76250
+N2 N 0.72760 0.05540 0.64060
+N3 N 1.16480 0.10110 0.93220
+N4 N 0.76770 0.46370 0.59500
+N5 N 1.07170 0.59290 0.69970
+C10 C 0.75160 0.11720 0.70150
+C11 C 0.64920 -0.02350 0.62450
+C12 C 0.57800 0.05320 0.56490
+C13 C 0.77440 0.04270 0.56820
+C14 C 0.74260 0.03630 0.83930
+C15 C 0.70870 0.13760 0.77250
+C16 C 0.81480 -0.07500 0.57380
+C17 C 1.14630 0.11340 0.85770
+C18 C 1.17840 0.02870 0.80270
+C19 C 1.22620 0.09440 0.76850
+C20 C 0.80000 0.45790 0.66100
+C21 C 0.81700 0.42610 0.53000
+C22 C 0.85860 0.53850 0.50450
+C23 C 0.67780 0.49770 0.55710
+C24 C 0.75490 0.50750 0.72550
+C25 C 0.77120 0.65550 0.73950
+C26 C 0.62560 0.39470 0.55770
+C27 C 1.04690 0.54470 0.75500
+C28 C 1.09430 0.73340 0.69490
+C29 C 1.02320 0.80020 0.62430
+C30 C 1.09140 0.50090 0.63540
+C31 C 1.10860 0.63130 0.90350
+C32 C 1.02550 0.63100 0.82270
+C33 C 1.18080 0.42270 0.67900
+#END

@@ -1,0 +1,117 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_QATVUC
+_audit_creation_date 2001-03-08
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD QATVUC
+_database_code_depnum_ccdc_archive 'CCDC 132870'
+_chemical_formula_sum 'C3 H10 N2'
+_chemical_formula_moiety
+;
+C3 H10 N2
+;
+_journal_coden_Cambridge 179
+_journal_volume 39
+_journal_year 2000
+_journal_page_first 918
+_journal_name_full 'Angew.Chem.,Int.Ed. '
+loop_
+_publ_author_name
+"V.R.Thalladi"
+"R.Boese"
+"H.-C.Weiss"
+_chemical_name_systematic
+;
+1,3-Propanediamine
+;
+_chemical_melting_point 250
+_cell_volume    456.941
+_exptl_crystal_colour 'colorless'
+_exptl_crystal_density_diffrn 1.078
+_exptl_crystal_description 'cylindrical'
+_diffrn_ambient_temperature 130
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.0318
+_refine_ls_wR_factor_gt 0.0318
+_symmetry_cell_setting orthorhombic
+_symmetry_space_group_name_H-M 'C m c 21'
+_symmetry_Int_Tables_number 36
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,1/2+z
+3 x,-y,1/2+z
+4 -x,y,z
+5 1/2+x,1/2+y,z
+6 1/2-x,1/2-y,1/2+z
+7 1/2+x,1/2-y,1/2+z
+8 1/2-x,1/2+y,z
+_cell_length_a 12.619(2)
+_cell_length_b 6.1297(10)
+_cell_length_c 5.9074(10)
+_cell_angle_alpha 90
+_cell_angle_beta 90
+_cell_angle_gamma 90
+_cell_formula_units_Z 4
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+H 0.23
+N 0.68
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+N1 N 0.29852(6) 0.70628(10) 0.09760(13)
+H1 H 0.2902(10) 0.7349(27) -0.0482(41)
+H2 H 0.2947(7) 0.5665(23) 0.1091(71)
+C1 C 0.39961(6) 0.78974(12) 0.18488(15)
+H3 H 0.3999(5) 0.9457(19) 0.1687(52)
+H4 H 0.4028(8) 0.7599(22) 0.3526(42)
+C2 C 0.50000 0.6988(2) 0.0754(2)
+H5 H 0.50000 0.7291(31) -0.0819(48)
+H6 H 0.50000 0.5392(29) 0.0835(76)
+C1C C 0.60039(6) 0.78974(12) 0.18488(15)
+N1C N 0.70148(6) 0.70628(10) 0.09760(13)
+H1C H 0.7098(10) 0.7349(27) -0.0482(41)
+H2C H 0.7053(7) 0.5665(23) 0.1091(71)
+H3C H 0.6001(5) 0.9457(19) 0.1687(52)
+H4C H 0.5972(8) 0.7599(22) 0.3526(42)
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_distance
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+N1 H1 0.885 1_555 1_555
+H2 N1 0.861 1_555 1_555
+C1 N1 1.468 1_555 1_555
+H3 C1 0.961 1_555 1_555
+H4 C1 1.008 1_555 1_555
+C2 C1 1.528 1_555 1_555
+H5 C2 0.948 1_555 1_555
+H6 C2 0.979 1_555 1_555
+C1C C2 1.528 1_555 1_555
+N1C C1C 1.468 1_555 1_555
+H1C N1C 0.885 1_555 1_555
+H2C N1C 0.861 1_555 1_555
+H3C C1C 0.961 1_555 1_555
+H4C C1C 1.008 1_555 1_555
+#END

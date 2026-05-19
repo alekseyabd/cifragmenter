@@ -1,0 +1,127 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_ADOJOV01
+_audit_creation_date 2023-06-07
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD ADOJOV01
+_database_code_depnum_ccdc_archive 'CCDC 2245382'
+_chemical_formula_sum 'C24 H16 Cl2 N4 O2 U1'
+_chemical_formula_moiety
+;
+C24 H16 Cl2 N4 O2 U1
+;
+_journal_coden_Cambridge 9
+_journal_year 2023
+_journal_name_full 'Inorg.Chem. '
+loop_
+_publ_author_name
+"H.Oher"
+"A.S.P.Gomes"
+"R.E.Wilson"
+"D.D.Schnaars"
+"V.Vallet"
+_chemical_name_systematic
+;
+dichloro-dioxo-bis(1,10-phenanthroline)-uranium(vi)
+;
+_cell_volume   1095.849
+_exptl_crystal_colour 'yellow'
+_exptl_crystal_density_diffrn 2.125
+_exptl_crystal_description 'prism'
+_diffrn_ambient_temperature 100
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.0369
+_refine_ls_wR_factor_gt 0.0369
+_symmetry_cell_setting triclinic
+_symmetry_space_group_name_H-M 'P -1'
+_symmetry_Int_Tables_number 2
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,-z
+_cell_length_a 8.5359(6)
+_cell_length_b 9.4193(7)
+_cell_length_c 14.5821(11)
+_cell_angle_alpha 79.964(1)
+_cell_angle_beta 89.774(1)
+_cell_angle_gamma 71.910(1)
+_cell_formula_units_Z 2
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+H 0.23
+Cl 0.99
+N 0.68
+O 0.68
+U 1.96
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+U1 U 0.78155(2) 0.23568(2) 0.22673(2)
+O1 O 0.6605(3) 0.1565(3) 0.16458(19)
+O2 O 0.9332(3) 0.3166(3) 0.25447(18)
+Cl1 Cl 0.92249(12) -0.02306(11) 0.34505(7)
+Cl2 Cl 0.53976(12) 0.50100(11) 0.21773(7)
+N1 N 0.5330(4) 0.1791(4) 0.3334(2)
+N2 N 0.7460(4) 0.2992(3) 0.4053(2)
+C1 C 0.4286(5) 0.1195(4) 0.2996(3)
+H1 H 0.44410 0.09470 0.23900
+C2 C 0.2973(5) 0.0915(4) 0.3486(3)
+H2 H 0.22590 0.04860 0.32140
+C3 C 0.2715(5) 0.1259(4) 0.4356(3)
+H3 H 0.18280 0.10680 0.46950
+C4 C 0.3782(5) 0.1901(4) 0.4744(3)
+C5 C 0.5085(5) 0.2140(4) 0.4202(3)
+C6 C 0.6230(4) 0.2768(4) 0.4588(3)
+C7 C 0.6021(5) 0.3121(4) 0.5489(3)
+C8 C 0.7172(5) 0.3698(4) 0.5849(3)
+H4 H 0.70770 0.39480 0.64540
+C9 C 0.8437(5) 0.3894(4) 0.5309(3)
+H5 H 0.92390 0.42730 0.55390
+C10 C 0.8528(5) 0.3532(4) 0.4421(3)
+H6 H 0.94070 0.36800 0.40560
+C11 C 0.3606(5) 0.2277(4) 0.5650(3)
+H7 H 0.27210 0.21190 0.60070
+C12 C 0.4679(5) 0.2858(4) 0.6012(3)
+H8 H 0.45420 0.30940 0.66200
+N3 N 1.0232(4) 0.0919(3) 0.1272(2)
+N4 N 0.8082(4) 0.3737(4) 0.0558(2)
+C13 C 1.1281(5) -0.0451(4) 0.1595(3)
+H9 H 1.10900 -0.09700 0.21820
+C14 C 1.2647(5) -0.1183(5) 0.1129(3)
+H10 H 1.33510 -0.21700 0.13910
+C15 C 1.2944(5) -0.0437(5) 0.0283(3)
+H11 H 1.38830 -0.08900 -0.00410
+C16 C 1.1856(5) 0.0990(4) -0.0095(3)
+C17 C 1.0503(5) 0.1646(4) 0.0424(3)
+C18 C 0.9369(5) 0.3112(4) 0.0041(3)
+C19 C 0.9599(5) 0.3853(4) -0.0852(3)
+C20 C 0.8431(5) 0.5264(4) -0.1231(3)
+H12 H 0.85440 0.57870 -0.18340
+C21 C 0.7126(5) 0.5864(5) -0.0710(3)
+H13 H 0.63130 0.68060 -0.09500
+C22 C 0.7014(5) 0.5074(4) 0.0172(3)
+H14 H 0.61140 0.55160 0.05250
+C23 C 1.2071(5) 0.1797(5) -0.0991(3)
+H15 H 1.29920 0.13620 -0.13330
+C24 C 1.0991(5) 0.3159(5) -0.1356(3)
+H16 H 1.11520 0.36660 -0.19540
+#END

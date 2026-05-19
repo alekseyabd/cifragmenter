@@ -1,0 +1,221 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_ZILTIA
+_audit_creation_date 2018-08-23
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD ZILTIA
+_database_code_depnum_ccdc_archive 'CCDC 1836021'
+_chemical_formula_sum 'C20 H23 N9 O5 S2 Zn1'
+_chemical_formula_moiety
+;
+C20 H23 N9 O5 S2 Zn1
+;
+_journal_coden_Cambridge 440
+_journal_volume 42
+_journal_year 2018
+_journal_page_first 15346
+_journal_name_full 'New J.Chem. '
+loop_
+_publ_author_name
+"A.Boughougal"
+"F.Z.Cherchali"
+"A.Messai"
+"N.Attik"
+"D.Decoret"
+"M.Hologne"
+"C.Sanglar"
+"G.Pilet"
+"J.B.Tommasino"
+"D.Luneau"
+_chemical_name_systematic
+;
+bis[4-amino-N-(pyrimidin-2-yl)benzene-1-sulfonamidato]-ammine-(aqua)-zinc(ii)
+;
+_chemical_name_common
+;
+bis[sulfadiazine]-ammine-(aqua)-zinc
+;
+_cell_volume   2501.178
+_exptl_crystal_colour 'colorless'
+_exptl_crystal_density_diffrn 1.591
+_exptl_crystal_description 'prismatic'
+_diffrn_ambient_temperature 293
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.0469
+_refine_ls_wR_factor_gt 0.0469
+_symmetry_cell_setting orthorhombic
+_symmetry_space_group_name_H-M 'P n a 21'
+_symmetry_Int_Tables_number 33
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2+z
+3 1/2+x,1/2-y,z
+4 -x,-y,1/2+z
+_cell_length_a 13.898(2)
+_cell_length_b 12.655(3)
+_cell_length_c 14.221(3)
+_cell_angle_alpha 90
+_cell_angle_beta 90
+_cell_angle_gamma 90
+_cell_formula_units_Z 4
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+H 0.23
+N 0.68
+O 0.68
+S 1.02
+Zn 1.22
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+Zn1 Zn 0.74222(4) 0.07753(5) 0.66509(10)
+N1 N 0.7512(3) -0.0999(4) 0.6036(4)
+C1 C 0.7552(4) -0.1697(6) 0.5337(5)
+C2 C 0.7430(4) -0.2746(6) 0.5484(5)
+C3 C 0.7261(4) -0.3068(5) 0.6391(4)
+N2 N 0.7199(3) -0.2409(4) 0.7118(3)
+C4 C 0.7345(3) -0.1388(4) 0.6917(4)
+N3 N 0.7350(3) -0.0604(4) 0.7571(4)
+S1 S 0.69997(9) -0.0741(1) 0.86335(12)
+O1 O 0.7257(3) 0.0239(3) 0.9092(3)
+O2 O 0.7335(3) -0.1700(3) 0.9079(3)
+C5 C 0.5733(3) -0.0784(4) 0.8597(4)
+C6 C 0.5250(4) -0.1743(4) 0.8650(4)
+C7 C 0.4258(4) -0.1758(4) 0.8621(4)
+C8 C 0.3735(4) -0.0820(4) 0.8541(4)
+N4 N 0.2736(3) -0.0856(4) 0.8555(4)
+C9 C 0.4220(4) 0.0133(4) 0.8501(4)
+C10 C 0.5219(4) 0.0150(4) 0.8525(4)
+N5 N 0.5971(3) 0.0832(3) 0.6294(3)
+C11 C 0.5386(4) 0.0063(4) 0.6004(4)
+C12 C 0.4406(4) 0.0221(4) 0.5930(4)
+C13 C 0.4069(4) 0.1200(5) 0.6150(4)
+N6 N 0.4633(3) 0.2015(3) 0.6417(3)
+C14 C 0.5579(3) 0.1783(4) 0.6501(4)
+N7 N 0.6251(3) 0.2508(4) 0.6784(4)
+S2 S 0.59881(10) 0.34852(10) 0.74059(12)
+O3 O 0.5233(3) 0.3288(3) 0.8088(3)
+O4 O 0.6901(3) 0.3837(4) 0.7812(4)
+C15 C 0.5576(4) 0.4525(4) 0.6686(4)
+C16 C 0.5783(4) 0.4556(5) 0.5734(4)
+C17 C 0.5521(4) 0.5429(5) 0.5201(4)
+C18 C 0.5061(4) 0.6295(4) 0.5620(4)
+N8 N 0.4844(4) 0.7201(4) 0.5114(5)
+C19 C 0.4843(4) 0.6244(4) 0.6571(5)
+C20 C 0.5094(4) 0.5376(5) 0.7097(4)
+N9 N 0.8089(4) 0.1687(4) 0.7647(4)
+O5 O 0.8210(4) 0.1230(5) 0.5516(4)
+H1 H 0.76670 -0.14450 0.47270
+H2 H 0.74620 -0.32320 0.49910
+H3 H 0.71750 -0.37820 0.65020
+H4 H 0.55980 -0.23720 0.87060
+H5 H 0.39330 -0.23990 0.86640
+H6 H 0.38780 0.07670 0.84550
+H7 H 0.55500 0.07880 0.84950
+H8 H 0.56420 -0.06040 0.58530
+H9 H 0.39940 -0.03240 0.57440
+H10 H 0.34090 0.13330 0.61050
+H11 H 0.61020 0.39860 0.54430
+H12 H 0.56540 0.54450 0.45530
+H13 H 0.45290 0.68110 0.68640
+H14 H 0.49350 0.53480 0.77340
+H15 H 0.24480 -0.14030 0.83270
+H16 H 0.24210 -0.03220 0.83350
+H17 H 0.86270 0.16930 0.55270
+H18 H 0.87200 0.16860 0.75480
+H19 H 0.48070 0.71710 0.45180
+H20 H 0.78720 0.23430 0.76040
+H21 H 0.79670 0.14320 0.82210
+H22 H 0.54540 0.75670 0.51700
+H23 H 0.80710 0.09030 0.49170
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_distance
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+Zn1 N1 2.413 1_555 1_555
+N1 C1 1.331 1_555 1_555
+C1 C2 1.355 1_555 1_555
+C2 C3 1.373 1_555 1_555
+C3 N2 1.331 1_555 1_555
+N2 C4 1.339 1_555 1_555
+C4 N1 1.366 1_555 1_555
+N3 Zn1 2.184 1_555 1_555
+S1 N3 1.597 1_555 1_555
+O1 S1 1.446 1_555 1_555
+O2 S1 1.446 1_555 1_555
+C5 S1 1.762 1_555 1_555
+C6 C5 1.389 1_555 1_555
+C7 C6 1.379 1_555 1_555
+C8 C7 1.397 1_555 1_555
+N4 C8 1.389 1_555 1_555
+C9 C8 1.383 1_555 1_555
+C10 C5 1.385 1_555 1_555
+N5 Zn1 2.081 1_555 1_555
+C11 N5 1.333 1_555 1_555
+C12 C11 1.381 1_555 1_555
+C13 C12 1.361 1_555 1_555
+N6 C13 1.350 1_555 1_555
+C14 N5 1.353 1_555 1_555
+N7 C14 1.370 1_555 1_555
+S2 N7 1.564 1_555 1_555
+O3 S2 1.451 1_555 1_555
+O4 S2 1.463 1_555 1_555
+C15 S2 1.763 1_555 1_555
+C16 C15 1.385 1_555 1_555
+C17 C16 1.388 1_555 1_555
+C18 C17 1.402 1_555 1_555
+N8 C18 1.387 1_555 1_555
+C19 C18 1.387 1_555 1_555
+C20 C15 1.396 1_555 1_555
+N9 Zn1 2.049 1_555 1_555
+O5 Zn1 2.033 1_555 1_555
+H1 C1 0.938 1_555 1_555
+H2 C2 0.934 1_555 1_555
+H3 C3 0.925 1_555 1_555
+H4 C6 0.935 1_555 1_555
+H5 C7 0.930 1_555 1_555
+H6 C9 0.935 1_555 1_555
+H7 C10 0.930 1_555 1_555
+H8 C11 0.941 1_555 1_555
+H9 C12 0.935 1_555 1_555
+H10 C13 0.935 1_555 1_555
+H11 C16 0.942 1_555 1_555
+H12 C17 0.940 1_555 1_555
+H13 C19 0.938 1_555 1_555
+H14 C20 0.933 1_555 1_555
+H15 N4 0.863 1_555 1_555
+H16 N4 0.864 1_555 1_555
+H17 O5 0.824 1_555 1_555
+H18 N9 0.888 1_555 1_555
+H19 N8 0.850 1_555 1_555
+H20 N9 0.885 1_555 1_555
+H21 N9 0.894 1_555 1_555
+H22 N8 0.969 1_555 1_555
+H23 O5 0.967 1_555 1_555
+C4 N3 1.360 1_555 1_555
+C9 C10 1.389 1_555 1_555
+N6 C14 1.352 1_555 1_555
+C19 C20 1.374 1_555 1_555
+#END

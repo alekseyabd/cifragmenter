@@ -1,0 +1,194 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_HIGDAG
+_audit_creation_date 2023-03-20
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD HIGDAG
+_database_code_depnum_ccdc_archive 'CCDC 2236570'
+_chemical_formula_sum 'C13 H29 I3 La1 N3 O1'
+_chemical_formula_moiety
+;
+C13 H29 I3 La1 N3 O1
+;
+_journal_coden_Cambridge 222
+_journal_volume 52
+_journal_year 2023
+_journal_page_first 4787
+_journal_name_full 'Dalton Trans. '
+loop_
+_publ_author_name
+"J.C.Wedal"
+"J.W.Ziller"
+"W.J.Evans"
+_chemical_name_systematic
+;
+triiodo-(tetrahydrofuran)-(1,4,7-trimethyl-1,4,7-triazonane)-lanthanum(iii)
+;
+_cell_volume   2150.801
+_exptl_crystal_colour 'colorless'
+_exptl_crystal_density_diffrn 2.356
+_exptl_crystal_description 'prism'
+_diffrn_ambient_temperature 93
+_diffrn_special_details
+;
+twin
+
+;
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.0397
+_refine_ls_wR_factor_gt 0.0397
+_symmetry_cell_setting orthorhombic
+_symmetry_space_group_name_H-M 'P n a 21'
+_symmetry_Int_Tables_number 33
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,-y,1/2+z
+3 1/2+x,1/2-y,z
+4 1/2-x,1/2+y,1/2+z
+_cell_length_a 16.0712(13)
+_cell_length_b 10.0909(8)
+_cell_length_c 13.2624(10)
+_cell_angle_alpha 90
+_cell_angle_beta 90
+_cell_angle_gamma 90
+_cell_formula_units_Z 4
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+H 0.23
+I 1.40
+La 2.07
+N 0.68
+O 0.68
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+La1 La 0.29596(3) 0.60288(5) 0.50683(5)
+I1 I 0.22543(4) 0.31423(6) 0.54889(7)
+I2 I 0.40994(4) 0.67750(7) 0.31984(5)
+I3 I 0.38556(4) 0.69308(6) 0.70515(5)
+O1 O 0.4209(4) 0.4350(6) 0.5032(6)
+N1 N 0.1508(6) 0.6734(9) 0.6030(7)
+N2 N 0.1673(6) 0.6406(9) 0.3830(7)
+N3 N 0.2490(5) 0.8624(8) 0.4830(6)
+C1 C 0.0769(6) 0.6595(11) 0.5357(8)
+H1 H 0.03330 0.60940 0.57220
+H2 H 0.05450 0.74900 0.52150
+C2 C 0.0933(7) 0.5917(11) 0.4377(8)
+H3 H 0.10040 0.49570 0.45060
+H4 H 0.04400 0.60260 0.39380
+C3 C 0.1834(7) 0.5511(12) 0.2960(8)
+H5 H 0.22120 0.59480 0.24850
+H6 H 0.13080 0.53080 0.26200
+H7 H 0.20880 0.46870 0.32020
+C4 C 0.1544(7) 0.7807(11) 0.3466(9)
+H8 H 0.10170 0.81470 0.37540
+H9 H 0.14810 0.77930 0.27240
+C5 C 0.2234(6) 0.8757(11) 0.3735(9)
+H10 H 0.20470 0.96760 0.36060
+H11 H 0.27220 0.85810 0.32980
+C6 C 0.3226(6) 0.9480(9) 0.4978(9)
+H12 H 0.34180 0.94060 0.56770
+H13 H 0.30770 1.04030 0.48350
+H14 H 0.36710 0.91990 0.45200
+C7 C 0.1803(7) 0.9083(10) 0.5492(10)
+H15 H 0.12950 0.91980 0.50800
+H16 H 0.19520 0.99590 0.57760
+C8 C 0.1616(8) 0.8154(11) 0.6339(8)
+H17 H 0.11000 0.84540 0.66780
+H18 H 0.20730 0.82070 0.68370
+C9 C 0.1364(7) 0.5962(12) 0.6967(9)
+H19 H 0.13790 0.50130 0.68120
+H20 H 0.08190 0.61930 0.72480
+H21 H 0.18000 0.61710 0.74590
+C10 C 0.4322(8) 0.3476(13) 0.4170(8)
+H22 H 0.46300 0.39380 0.36270
+H23 H 0.37760 0.31900 0.39020
+C11 C 0.4811(7) 0.2294(12) 0.4540(9)
+H24 H 0.54060 0.23770 0.43580
+H25 H 0.45900 0.14610 0.42510
+C12 C 0.4696(7) 0.2322(10) 0.5680(8)
+H26 H 0.41830 0.18520 0.58850
+H27 H 0.51790 0.19250 0.60320
+C13 C 0.4633(6) 0.3793(10) 0.5888(8)
+H28 H 0.43130 0.39570 0.65140
+H29 H 0.51930 0.41880 0.59620
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_distance
+_geom_bond_site_symmetry_1
+_geom_bond_site_symmetry_2
+La1 I1 3.175 1_555 1_555
+I2 La1 3.174 1_555 1_555
+I3 La1 3.134 1_555 1_555
+O1 La1 2.628 1_555 1_555
+N1 La1 2.752 1_555 1_555
+N2 La1 2.668 1_555 1_555
+N3 La1 2.744 1_555 1_555
+C1 N1 1.492 1_555 1_555
+H1 C1 0.990 1_555 1_555
+H2 C1 0.990 1_555 1_555
+C2 N2 1.478 1_555 1_555
+H3 C2 0.990 1_555 1_555
+H4 C2 0.989 1_555 1_555
+C3 N2 1.488 1_555 1_555
+H5 C3 0.980 1_555 1_555
+H6 C3 0.980 1_555 1_555
+H7 C3 0.980 1_555 1_555
+C4 N2 1.508 1_555 1_555
+H8 C4 0.990 1_555 1_555
+H9 C4 0.989 1_555 1_555
+C5 N3 1.515 1_555 1_555
+H10 C5 0.990 1_555 1_555
+H11 C5 0.991 1_555 1_555
+C6 N3 1.478 1_555 1_555
+H12 C6 0.980 1_555 1_555
+H13 C6 0.980 1_555 1_555
+H14 C6 0.980 1_555 1_555
+C7 N3 1.485 1_555 1_555
+H15 C7 0.989 1_555 1_555
+H16 C7 0.990 1_555 1_555
+C8 N1 1.500 1_555 1_555
+H17 C8 0.991 1_555 1_555
+H18 C8 0.989 1_555 1_555
+C9 N1 1.485 1_555 1_555
+H19 C9 0.980 1_555 1_555
+H20 C9 0.980 1_555 1_555
+H21 C9 0.980 1_555 1_555
+C10 O1 1.455 1_555 1_555
+H22 C10 0.990 1_555 1_555
+H23 C10 0.990 1_555 1_555
+C11 C10 1.510 1_555 1_555
+H24 C11 0.990 1_555 1_555
+H25 C11 0.990 1_555 1_555
+C12 C11 1.523 1_555 1_555
+H26 C12 0.989 1_555 1_555
+H27 C12 0.990 1_555 1_555
+C13 O1 1.438 1_555 1_555
+H28 C13 0.991 1_555 1_555
+H29 C13 0.989 1_555 1_555
+C1 C2 1.492 1_555 1_555
+C4 C5 1.509 1_555 1_555
+C7 C8 1.494 1_555 1_555
+C12 C13 1.513 1_555 1_555
+#END

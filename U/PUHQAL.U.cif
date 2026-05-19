@@ -1,0 +1,205 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_PUHQAL
+_audit_creation_date 2010-05-26
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD PUHQAL
+_database_code_depnum_ccdc_archive 'CCDC 769889'
+_chemical_formula_sum 'C32 H34 Cl6 N8 O12 P2 U1'
+_chemical_formula_moiety
+;
+C32 H34 Cl6 N8 O12 P2 U1
+;
+_journal_coeditor_code "IUCr CV2695"
+_journal_coden_Cambridge 1370
+_journal_volume 66
+_journal_year 2010
+_journal_page_first m306
+_journal_name_full 'Acta Crystallogr.,Sect.E:Struct.Rep.Online '
+loop_
+_publ_author_name
+"K.O.Znovjyak"
+"V.A.Ovchynnikov"
+"T.Yu.Sliva"
+"S.V.Shishkina"
+"V.M.Amirkhanov"
+_chemical_name_systematic
+;
+bis(N-(bis(methyl(phenyl)amino)phosphoryl)-2,2,2-trichloroacetamide)-bis(nitra
+to)-dioxo-uranium(vi)
+;
+_cell_volume   4673.657
+_exptl_crystal_colour 'yellow'
+_exptl_crystal_density_diffrn 1.756
+_exptl_crystal_description 'block'
+_diffrn_ambient_temperature 293
+_refine_special_details
+;
+The trichloromethyl group is rotationally disordered between two orientations 
+with occupancies 0.567:0.433 in one ligand, and a methyl(phenyl)amine 
+fragment is disordered over two conformations with occupancies 0.60:0.40 in 
+the other ligand.
+;
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.0479
+_refine_ls_wR_factor_gt 0.0479
+_symmetry_cell_setting monoclinic
+_symmetry_space_group_name_H-M 'P 21/n'
+_symmetry_Int_Tables_number 14
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 1/2-x,1/2+y,1/2-z
+3 -x,-y,-z
+4 -1/2+x,-1/2-y,-1/2+z
+_cell_length_a 10.2180(4)
+_cell_length_b 16.2228(6)
+_cell_length_c 28.4327(7)
+_cell_angle_alpha 90
+_cell_angle_beta 97.421(3)
+_cell_angle_gamma 90
+_cell_formula_units_Z 4
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+H 0.23
+Cl 0.99
+N 0.68
+O 0.68
+P 1.05
+U 1.46
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+U1 U 0.871559(19) 0.121947(13) 0.140066(7)
+P1 P 0.70900(15) 0.16278(10) 0.01657(5)
+P2 P 1.03225(13) 0.08951(9) 0.26388(5)
+O1 O 0.7295(5) 0.1454(3) 0.06851(15)
+O2 O 1.0084(4) 0.0994(3) 0.21199(15)
+N1 N 0.7594(5) 0.2608(3) 0.01177(16)
+H1 H 0.81350 0.27980 0.03490
+O3 O 0.8433(4) -0.0173(3) 0.17804(14)
+N2 N 0.9692(5) -0.0036(3) 0.27361(17)
+H2 H 0.91850 -0.02560 0.25040
+O4 O 0.7016(6) -0.1106(3) 0.15164(19)
+O5 O 0.8993(4) 0.2611(3) 0.10364(15)
+O6 O 0.7473(4) 0.1592(3) 0.17174(15)
+O7 O 0.9941(5) 0.0840(3) 0.10814(16)
+O8 O 1.0157(5) 0.2449(3) 0.17055(16)
+N3 N 0.7533(5) -0.0451(3) 0.14771(18)
+O9 O 1.0225(7) 0.3611(3) 0.1343(2)
+N4 N 1.1892(4) 0.0966(3) 0.28134(17)
+N5 N 0.9589(5) 0.1539(3) 0.2961(2)
+N6 N 0.7957(6) 0.1049(3) -0.0149(2)
+O10 O 0.7204(5) 0.0014(3) 0.11269(15)
+N7 N 0.9823(5) 0.2920(3) 0.13605(19)
+N8 N 0.5536(5) 0.1541(4) -0.00397(17)
+Cl1 Cl 0.7477(3) -0.1115(2) 0.3015(2)
+O11 O 0.6630(5) 0.2949(3) -0.06185(15)
+Cl2 Cl 0.9530(6) -0.19012(19) 0.26862(15)
+O12 O 1.0626(6) -0.0249(3) 0.34914(16)
+C1 C 0.8482(6) 0.1325(4) 0.3194(2)
+C2 C 0.9902(6) -0.0475(4) 0.3143(2)
+C3 C 0.8613(8) 0.1282(4) 0.3677(3)
+H3 H 0.94210 0.13930 0.38560
+C4 C 0.8742(8) 0.1335(4) -0.0495(3)
+C5 C 0.7230(7) 0.3129(4) -0.0250(2)
+C6 C 0.4569(7) 0.1903(5) 0.0203(3)
+C7 C 0.7273(7) 0.1217(6) 0.2935(3)
+H4 H 0.71620 0.12850 0.26080
+C8 C 0.7531(10) 0.1072(6) 0.3897(3)
+H5 H 0.76220 0.10340 0.42260
+C9 C 0.9179(9) -0.1300(4) 0.3144(3)
+C10 C 0.6373(8) 0.0924(8) 0.3650(3)
+H6 H 0.56620 0.07660 0.38030
+C11 C 0.4102(9) 0.1501(7) 0.0586(3)
+H7 H 0.44630 0.09990 0.06950
+C12 C 0.4023(9) 0.2673(6) 0.0069(3)
+H8 H 0.43410 0.29740 -0.01700
+C13 C 0.7731(5) 0.3968(3) -0.01573(12)
+C14 C 0.9943(10) 0.2414(5) 0.2964(4)
+H9 H 0.94310 0.27100 0.31690
+H10 H 0.97670 0.26300 0.26480
+H11 H 1.08650 0.24750 0.30770
+C15 C 0.8354(15) 0.1152(7) -0.0970(4)
+H12 H 0.75920 0.08460 -0.10590
+C16 C 0.7946(12) 0.0162(5) -0.0064(4)
+H13 H 0.84880 -0.01090 -0.02680
+H14 H 0.70580 -0.00400 -0.01280
+H15 H 0.82850 0.00520 0.02610
+C17 C 0.6225(8) 0.1005(7) 0.3167(4)
+H16 H 0.54020 0.09150 0.29930
+C18 C 0.9891(12) 0.1742(7) -0.0377(5)
+H17 H 1.01550 0.18560 -0.00580
+C19 C 0.3010(14) 0.2981(10) 0.0294(6)
+H18 H 0.26330 0.34840 0.01960
+Cl3 Cl 0.9432(4) -0.1782(2) 0.36751(10)
+C20 C 0.9124(14) 0.1433(8) -0.1318(4)
+H19 H 0.88620 0.13320 -0.16390
+C21 C 1.0247(13) 0.1852(7) -0.1174(6)
+H20 H 1.07370 0.20510 -0.14040
+C22 C 1.0703(13) 0.1998(7) -0.0707(5)
+H21 H 1.15090 0.22550 -0.06150
+C23 C 0.5054(8) 0.1276(6) -0.0522(3)
+H22 H 0.41070 0.12710 -0.05650
+H23 H 0.53770 0.07330 -0.05740
+H24 H 0.53610 0.16520 -0.07450
+C24 C 0.3089(13) 0.1862(11) 0.0799(4)
+H25 H 0.27800 0.15970 0.10530
+C25 C 0.2554(13) 0.2578(14) 0.0648(5)
+H26 H 0.18600 0.27980 0.07890
+C26 C 1.3294(17) 0.1168(16) 0.2199(7)
+H27 H 1.30080 0.17120 0.21900
+C27 C 1.280(3) 0.0668(16) 0.2495(10)
+C28 C 1.417(2) 0.096(3) 0.1911(7)
+H28 H 1.45340 0.13520 0.17280
+C29 C 1.452(2) 0.018(3) 0.1893(14)
+H29 H 1.49570 -0.00130 0.16480
+C30 C 1.421(3) -0.038(3) 0.2255(18)
+H30 H 1.46500 -0.08790 0.23120
+C31 C 1.320(3) -0.0131(16) 0.2518(17)
+H31 H 1.28150 -0.05080 0.27040
+C32 C 1.257(3) 0.116(2) 0.326(1)
+H32 H 1.35020 0.11500 0.32460
+H33 H 1.23520 0.07670 0.34890
+H34 H 1.23160 0.17030 0.33510
+Cl4 Cl 0.9423(8) 0.4061(6) 0.0048(7)
+Cl5 Cl 0.7365(18) 0.4709(5) -0.0607(3)
+Cl6 Cl 0.701(2) 0.4297(7) 0.0339(4)
+C33? C 1.235(4) 0.1244(19) 0.3328(12)
+C34? C 1.277(3) 0.0532(18) 0.2554(12)
+C35? C 1.325(3) 0.084(2) 0.2186(12)
+C36? C 1.414(3) 0.048(2) 0.1948(11)
+C37? C 1.454(5) -0.026(3) 0.2086(11)
+C38? C 1.415(2) -0.0641(16) 0.2503(14)
+C39? C 1.318(3) -0.0223(15) 0.2719(9)
+Cl7? Cl 0.9345(8) 0.3982(7) -0.0312(7)
+Cl8? Cl 0.6768(16) 0.4636(6) -0.0549(5)
+Cl9? Cl 0.7851(17) 0.4390(6) 0.04167(19)
+H35? H 1.32950 0.12590 0.33820
+H36? H 1.20270 0.08640 0.35440
+H37? H 1.20060 0.17850 0.33760
+H38? H 1.29540 0.13610 0.20820
+H39? H 1.44560 0.07420 0.16940
+H40? H 1.50970 -0.05510 0.19080
+H41? H 1.45240 -0.11330 0.26240
+H42? H 1.28230 -0.04620 0.29710
+#END

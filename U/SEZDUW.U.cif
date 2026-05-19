@@ -1,0 +1,108 @@
+
+#######################################################################
+#
+#                 Cambridge Crystallographic Data Centre
+#                                CCDC
+#
+#######################################################################
+#
+# If this CIF has been generated from an entry in the Cambridge
+# Structural Database, then it will include bibliographic, chemical,
+# crystal, experimental, refinement or atomic coordinate data resulting
+# from the CCDC's data processing and validation procedures.
+#
+#######################################################################
+
+data_CSD_CIF_SEZDUW
+_audit_creation_date 1991-02-22
+_audit_creation_method CSD-ConQuest-V1
+_database_code_CSD SEZDUW
+_database_code_depnum_ccdc_archive 'CCDC 1258263'
+_chemical_formula_sum 'C8 H17 Cl1 N2 O6 U1'
+_chemical_formula_moiety
+;
+C8 H17 Cl1 N2 O6 U1
+;
+_journal_coden_Cambridge 127
+_journal_volume 47
+_journal_year 1989
+_journal_page_first 588
+_journal_name_full 'Huaxue Xuebao(Chin.)(Acta Chim.Sinica) '
+loop_
+_publ_author_name
+"Zhang Da-Chuan"
+"Zhu Zhan-Yang"
+"Lin Zheng-Jiong"
+"Yu Zhi-Hui"
+"Guo Ao-Ling"
+"Feng Xi-Zhang"
+"Li Xing-Fu"
+_chemical_name_systematic
+;
+(Acetato-O,O')-chloro-bis(dimethylformamide-O)-dioxo-uranium
+;
+_cell_volume   1531.425
+_exptl_special_details
+;
+x(O11) is -0.0308, not 0.0308
+
+;
+_diffrn_ambient_temperature ?
+_diffrn_special_details
+;
+The study was carried out at room temperature,in the range 283-303K
+
+;
+#These two values have been output from a single CSD field.
+_refine_ls_R_factor_gt 0.0787
+_refine_ls_wR_factor_gt 0.0787
+_symmetry_cell_setting monoclinic
+_symmetry_space_group_name_H-M 'P 21/c'
+_symmetry_Int_Tables_number 14
+loop_
+_symmetry_equiv_pos_site_id
+_symmetry_equiv_pos_as_xyz
+1 x,y,z
+2 -x,1/2+y,1/2-z
+3 -x,-y,-z
+4 x,-1/2-y,-1/2+z
+_cell_length_a 8.76
+_cell_length_b 23.869
+_cell_length_c 7.742
+_cell_angle_alpha 90
+_cell_angle_beta 108.91
+_cell_angle_gamma 90
+_cell_formula_units_Z 4
+loop_
+_atom_type_symbol
+_atom_type_radius_bond
+C 0.68
+Cl 0.99
+N 0.68
+O 0.68
+U 1.46
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+U1 U 0.1696(1) 0.87300 0.6424(1)
+Cl1 Cl 0.2877(8) 0.9775(3) 0.6783(10)
+O1 O 0.2926(24) 0.8541(9) 0.8608(28)
+O2 O 0.0479(26) 0.8902(8) 0.4153(27)
+O3 O -0.0308(18) 0.8029(7) 0.6460(23)
+O4 O 0.1701(20) 0.7751(7) 0.5613(25)
+O5 O -0.0128(19) 0.9177(8) 0.7658(22)
+O6 O 0.3879(24) 0.8586(7) 0.5273(37)
+N1 N -0.1899(20) 0.9748(8) 0.8333(21)
+N2 N 0.5317(23) 0.8319(10) 0.3509(31)
+C1 C 0.0424(30) 0.7634(9) 0.5943(37)
+C2 C -0.0268(37) 0.7061(11) 0.5706(37)
+C3 C -0.0780(26) 0.9655(11) 0.7541(30)
+C4 C -0.2526(30) 0.9311(12) 0.9193(43)
+C5 C -0.2697(30) 1.0293(12) 0.8094(33)
+C6 C 0.4157(33) 0.8232(13) 0.4284(45)
+C7 C 0.5603(40) 0.7873(21) 0.2249(54)
+C8 C 0.6282(35) 0.8773(15) 0.3582(71)
+#END

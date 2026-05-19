@@ -1,172 +1,74 @@
-#!/usr/bin/env bash
-set -euo pipefail
+#!/usr/bin/env python3
+"""CiFragmenter — кроссплатформенный менеджер окружения и запуска"""
+from __future__ import annotations
 
-# ====== настройки проекта ======
-PROJECT_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-VENV_DIR="${CIFRAGMENTER_VENV:-$PROJECT_ROOT/.venv}"
+import subprocess
+import sys
+import os
+import shutil
+from pathlib import Path
 
-PY="$VENV_DIR/bin/python"
-PIP="$VENV_DIR/bin/pip"
+PROJECT_ROOT = Path(__file__).parent.resolve()
+ENV_NAME = os.environ.get("CIFRAGMENTER_ENV", "cifragmenter")
 
-OPENBABEL_PREFIX="$PROJECT_ROOT/openbabel"
-OB_BUILD_DIR="$PROJECT_ROOT/OBbuild"
-OB_SRC_DIR="$PROJECT_ROOT/openbabel-openbabel-3-1-1"
+def run_cmd(cmd: list[str], env: dict | None = None) -> int:
+    """Запуск внешней команды с передачей кода возврата"""
+    try:
+        return subprocess.run(cmd, env=env, check=False).returncode
+    except FileNotFoundError:
+        print(f"ERROR: Не найдена команда: {cmd[0]}", file=sys.stderr)
+        return 2
 
-cmd="${1:-}"
-shift || true
+def conda_exists() -> bool: return shutil.which("conda") is not None
+def mamba_exists() -> bool: return shutil.which("mamba") is not None
+def get_pkg_manager() -> str | None:
+    if mamba_exists(): return "mamba"
+    if conda_exists(): return "conda"
+    return None
 
-die() { echo "ERROR: $*" >&2; exit 2; }
-
-ensure_venv() {
-  if [[ ! -x "$PY" ]]; then
-    die "venv не найден. Сначала: ./cifragmenter setup"
-  fi
-}
-
-py_mm() {
-  "$PY" -c 'import sys; print(f"{sys.version_info.major}.{sys.version_info.minor}")'
-}
-
-ob_site_packages() {
-  local mm
-  mm="$(py_mm)"
-  echo "$OPENBABEL_PREFIX/lib/python${mm}/site-packages"
-}
-
-apply_pythonpath() {
-  local sp
-  sp="$(ob_site_packages)"
-  if [[ -d "$sp" ]]; then
-    export PYTHONPATH="$sp:${PYTHONPATH:-}"
-  fi
-}
-
-case "$cmd" in
-  setup)
-    cd "$PROJECT_ROOT"
-
-    command -v python3.12 >/dev/null 2>&1 || die "python3.12 не найден в системе"
-    if [[ ! -d "$VENV_DIR" ]]; then
-      python3.12 -m venv "$VENV_DIR"
-    fi
-
-    "$PY" -m pip install --upgrade pip
-
-    # Установка SWIG
-    command -v swig >/dev/null 2>&1 || { echo "Установка SWIG..."; brew install swig; }
-
-    "$PIP" install numpy scipy matplotlib
-    "$PIP" install pymatgen
-    "$PIP" install cmake
-    "$PIP" install rdkit
-
-    [[ -d "$OB_SRC_DIR" ]] || die "Нет исходников OpenBabel: $OB_SRC_DIR"
-
-    mkdir -p "$OB_BUILD_DIR"
-    cd "$OB_BUILD_DIR"
-
-    PYEXE="$PY"
-    PYINC="$("$PY" -c 'import sysconfig; print(sysconfig.get_path("include"))')"
-    PYLIB="$("$PY" -c 'import sysconfig, os; print(os.path.join(sysconfig.get_config_var("LIBDIR"), sysconfig.get_config_var("LDLIBRARY")))')"
-
-    unset CONDA_PREFIX CONDA_DEFAULT_ENV CONDA_PYTHON_EXE _CE_CONDA _CE_M
-    "$PY" -m cmake \
-  -DCMAKE_POLICY_VERSION_MINIMUM=3.5 \
-  -DPYTHON_BINDINGS=ON \
-  -DRUN_SWIG=ON \
-  -DBUILD_TESTING=OFF \
-  -DPython3_EXECUTABLE="$PY" \
-  -DPython3_ROOT_DIR="$(dirname "$(dirname "$PY")")" \
-  -DPython3_FIND_STRATEGY=LOCATION \
-  -DPython3_FIND_VIRTUALENV=ONLY \
-  -DCMAKE_INSTALL_PREFIX="$OPENBABEL_PREFIX" \
-  "$OB_SRC_DIR"
-
-  	"$PIP" install -U pip setuptools wheel 
-
-    make -j"$(getconf _NPROCESSORS_ONLN 2>/dev/null || sysctl -n hw.ncpu 2>/dev/null || echo 4)"
-     make install
-
-    # Ищем и копируем Python модули
-    SP="$(ob_site_packages)"
-    mkdir -p "$SP"
+def setup():
+    mgr = get_pkg_manager()
+    if not mgr:
+        print("ERROR: Conda/Mamba не найдены. Установите Miniconda/Miniforge.", file=sys.stderr)
+        sys.exit(2)
+        
+    env_file = PROJECT_ROOT / "environment.yml"
+    if not env_file.exists():
+        print(f"ERROR: Файл {env_file} не найден.", file=sys.stderr)
+        sys.exit(2)
+        
+    print(f"Создание/обновление окружения '{ENV_NAME}' через {mgr}...")
     
-    # Копируем .so файлы из build директории
-    find "$OB_BUILD_DIR" -name "_openbabel*.so" -exec cp {} "$SP/" \; 2>/dev/null || true
-    find "$OB_BUILD_DIR" -name "openbabel*.py" -exec cp {} "$SP/" \; 2>/dev/null || true
+    # Надёжный способ подтверждения без зависимости от версии CLI
+    setup_env = os.environ.copy()
+    setup_env["CONDA_ALWAYS_YES"] = "true"
+    setup_env["MAMBA_ALWAYS_YES"] = "true"
     
-    # Если не нашли, пробуем из исходников
-    if [[ ! -f "$SP"/*openbabel* ]]; then
-        if [[ -d "$OB_SRC_DIR/scripts/python/openbabel" ]]; then
-            cp -r "$OB_SRC_DIR/scripts/python/openbabel" "$SP/"
-        fi
-        if [[ -d "$OB_SRC_DIR/scripts/python/pybel.py" ]]; then
-            cp "$OB_SRC_DIR/scripts/python/pybel.py" "$SP/"
-        fi
-    fi
+    cmd = [mgr, "env", "update", "-n", ENV_NAME, "--file", str(env_file)]
+    ret = run_cmd(cmd, env=setup_env)
     
-    cd "$PROJECT_ROOT"
+    if ret == 0:
+        print(f"✓ Окружение готово. Активируйте: conda activate {ENV_NAME}")
+        print(f"  Запуск: cifragmenter run <путь_к_папке_с_cif>")
+    else:
+        print(f"✗ Ошибка при создании окружения. Код возврата: {ret}", file=sys.stderr)
+    sys.exit(ret)
 
-    SP="$(ob_site_packages)"
-    cat > "$PROJECT_ROOT/.cifragmenter.env" <<EOF
-# autogenerated by ./cifragmenter setup
-export PYTHONPATH="$SP:\${PYTHONPATH:-}"
+def run_cli(args: list[str]):
+    if not os.environ.get("CONDA_PREFIX"):
+        print(f"ERROR: Запустите 'conda activate {ENV_NAME}'", file=sys.stderr)
+        sys.exit(2)
+    sys.exit(run_cmd([sys.executable, "-m", "cifragmenter.cli"] + args))
 
-	"$PIP" install -e "$PROJECT_ROOT"
+def main():
+    if len(sys.argv) < 2:
+        print("Использование: cifragmenter [setup|run|exec] [args...]")
+        sys.exit(0)
+    cmd, args = sys.argv[1], sys.argv[2:]
+    if cmd == "setup": setup()
+    elif cmd == "run": run_cli(args)
+    elif cmd == "exec": run_cli(["exec"] + args)
+    else: print(f"Неизвестная команда: {cmd}", file=sys.stderr); sys.exit(2)
 
-
-EOF
-
-    echo "OK"
-    echo "OpenBabel установлен в: $OPENBABEL_PREFIX"
-    echo "PYTHONPATH будет добавлен: $SP"
-    echo "Запуск: ./cifragmenter run <путь_до_файла>"
-    ;;
-
-  shell)
-    ensure_venv
-    echo "Активируй окружение:"
-    echo "  source \"$VENV_DIR/bin/activate\""
-    if [[ -f "$PROJECT_ROOT/.cifragmenter.env" ]]; then
-      echo "Подключи PYTHONPATH:"
-      echo "  source \"$PROJECT_ROOT/.cifragmenter.env\""
-    fi
-    ;;
-
-  run)
-    ensure_venv
-    [[ -f "$PROJECT_ROOT/.cifragmenter.env" ]] && source "$PROJECT_ROOT/.cifragmenter.env"
-    apply_pythonpath
-    exec "$PY" -m cifragmenter.cli "$@"
-    ;;
-
-  exec)
-    ensure_venv
-    [[ -f "$PROJECT_ROOT/.cifragmenter.env" ]] && source "$PROJECT_ROOT/.cifragmenter.env"
-    apply_pythonpath
-    exec "$PY" "$@"
-    ;;
-
-  ""|-h|--help|help)
-    cat <<'EOF'
-CiFragmenter
-
-Команды:
-  ./cifragmenter setup
-  ./cifragmenter shell
-  ./cifragmenter run <input_file> [--log-level INFO]
-  ./cifragmenter exec <python_args...>
-
-Ожидается папка с исходниками OpenBabel:
-  ./openbabel-openbabel-3-1-1
-
-Переменные:
-  CIFRAGMENTER_VENV=...   (изменить путь к venv)
-EOF
-    ;;
-
-  *)
-    die "Неизвестная команда: $cmd (см. ./cifragmenter --help)"
-    ;;
-esac
-
+if __name__ == "__main__":
+    main()
