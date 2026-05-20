@@ -44,7 +44,7 @@ def cif_to_mols(file_name, first_name, ccdc_chemical_name_systematic, db_code_pa
                     for nbr_idx, angle in neighbor_angles.items():
                         if not supercell[nbr_idx].is_ordered: return []
                         donor_atom = get_species_element(supercell[nbr_idx])
-                        label = f"{elem}_{angle}_{poly_volume}"
+                        label = f"{elem}{i}_{angle}_{poly_volume}"
                         donor_labels.setdefault(nbr_idx, []).append(label)
             for key, val in donor_labels.items():
                 Vpvd[key] = float(val[0].split('_')[3])

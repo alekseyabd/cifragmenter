@@ -82,6 +82,7 @@ def remove_duplicates_and_substructures(mol_list, chem_uniq, fragment_type, aver
                         sdf_prop_str = "[" + ", ".join(f"'{x}'" for x in processed) + "]"
                         main_mol.SetProp(prop, sdf_prop_str)
                     else: main_mol.SetProp(prop, str(merged))
+                main_mol.SetProp('compound_name', chemical_name_systematic)
             if rows_to_drop: df = df.drop(rows_to_drop).reset_index(drop=True)
         
         return df
